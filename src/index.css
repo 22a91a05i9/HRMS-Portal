@@ -1,0 +1,32 @@
+html {
+  min-height: 100%;
+  font-family: 'Outfit', sans-serif !important;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Outfit', sans-serif !important;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+  font-family: 'Outfit', sans-serif !important;
+}
+
+body, body * {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+button, input, select, textarea, optgroup, option {
+  font-family: 'Outfit', sans-serif !important;
+}
+
+*, *::before, *::after {
+  font-family: inherit !important;
+}

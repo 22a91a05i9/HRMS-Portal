@@ -1,0 +1,72 @@
+{
+  "payrollMetrics": [
+    {
+      "label": "Gross Payroll",
+      "value": "₹2.45 Cr",
+      "change": "+6.2%",
+      "period": "vs last month",
+      "icon": "users"
+    },
+    {
+      "label": "Net Disbursal",
+      "value": "₹1.98 Cr",
+      "change": "+5.4%",
+      "period": "vs last month",
+      "icon": "success"
+    },
+    {
+      "label": "Total Deductions",
+      "value": "₹47 L",
+      "change": "-3.1%",
+      "period": "vs last month",
+      "icon": "clock"
+    },
+    {
+      "label": "Pending Actions",
+      "value": "6",
+      "change": "+2",
+      "period": "from last run",
+      "icon": "flag"
+    }
+  ],
+  "recentPayruns": [
+    {
+      "month": "May 2025",
+      "employeeCount": "120",
+      "status": "In Progress",
+      "processDate": "-"
+    },
+    {
+      "month": "Apr 2025",
+      "employeeCount": "118",
+      "status": "Completed",
+      "processDate": "Apr 28, 2025"
+    },
+    {
+      "month": "Mar 2025",
+      "employeeCount": "115",
+      "status": "Completed",
+      "processDate": "Mar 29, 2025"
+    }
+  ],
+  "alerts": [
+    {
+      "type": "error",
+      "title": "Salary spike detected",
+      "message": "2 employees require review",
+      "count": "2"
+    },
+    {
+      "type": "warning",
+      "title": "Missing bank details",
+      "message": "3 employees pending update",
+      "count": "3"
+    },
+    {
+      "type": "warning",
+      "title": "Timesheet not submitted",
+      "message": "5 employees pending submission",
+      "count": "5"
+    }
+  ]
+}

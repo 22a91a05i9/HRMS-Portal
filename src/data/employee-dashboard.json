@@ -1,0 +1,149 @@
+{
+  "sidebarTitle": "Leave Management",
+  "sections": [
+    { "label": "Leave Dashboard", "view": "employee-leave-dashboard" },
+    { "label": "Apply Leave", "view": "employee-apply-leave" },
+    { "label": "My Leave Requests", "view": "employee-my-leave-requests" },
+    { "label": "Leave Calendar", "view": "employee-leave-calendar" },
+    { "label": "Leave Balance", "view": "employee-leave-balance", "badge": "8" }
+  ],
+  "policyTitle": "Team Policy",
+  "policyLinks": [
+    { "label": "Leave Policies", "view": "employee-help-desk" },
+    { "label": "Timesheet", "view": "employee-time-sheet" }
+  ],
+  "supportTitle": "Support",
+  "supportLinks": [
+    { "label": "Help Desk", "view": "employee-help-desk" },
+    { "label": "FAQ", "view": "employee-help-desk" }
+  ],
+  "header": {
+    "title": "Leave Dashboard",
+    "subtitle": "Overview of your leave balance, upcoming leaves and team availability",
+    "switcherLabel": "Employee Portal",
+    "profileNote": "Standard Plan"
+  },
+  "cards": {
+    "leaveBalance": {
+      "title": "Leave Balance",
+      "badge": "FY 2026",
+      "items": [
+        { "label": "Sick Leave", "value": "6 / 12 Days", "progress": "50%", "tone": "green" },
+        { "label": "Casual Leave", "value": "8 / 12 Days", "progress": "66%", "tone": "amber" },
+        { "label": "Comp-off", "value": "3 / 5 Days", "progress": "60%", "tone": "violet" }
+      ]
+    },
+    "quickApply": {
+      "title": "Quick Apply",
+      "subtitle": "Request leave instantly",
+      "actions": [
+        { "label": "Apply Sick Leave", "tone": "green", "shortLabel": "+" },
+        { "label": "Apply Casual Leave", "tone": "amber", "shortLabel": "+" },
+        { "label": "Apply Comp-off", "tone": "violet", "shortLabel": "+" }
+      ]
+    },
+    "teamAvailability": {
+      "title": "Team Availability",
+      "percentage": "72%",
+      "items": [
+        { "label": "Available", "value": "18", "tone": "blue", "color": "#3b82f6" },
+        { "label": "On Leave", "value": "5", "tone": "amber", "color": "#f97316" },
+        { "label": "Resting", "value": "2", "tone": "slate", "color": "#94a3b8" }
+      ],
+      "footer": "Total: 25"
+    },
+    "holidays": {
+      "title": "Upcoming Holidays",
+      "actionLabel": "View All",
+      "items": [
+        { "date": "MAY 15", "title": "Parshuram Jayanti", "day": "Thursday" },
+        { "date": "MAY 26", "title": "Buddha Purnima", "day": "Monday" },
+        { "date": "AUG 15", "title": "Independence Day", "day": "Friday" }
+      ]
+    }
+  },
+  "weekView": {
+    "title": "Week View",
+    "rangeLabel": "May 12 - May 18, 2026",
+    "todayLabel": "Today",
+    "filterLabel": "Filters",
+    "days": [
+      { "label": "MON", "date": "12" },
+      { "label": "TUE", "date": "13" },
+      { "label": "WED", "date": "14" },
+      { "label": "THU", "date": "15" },
+      { "label": "FRI", "date": "16", "active": true },
+      { "label": "SAT", "date": "17" },
+      { "label": "SUN", "date": "18" }
+    ],
+    "timeSlots": [
+      { "time": "9 AM" },
+      { "time": "10 AM" },
+      { "time": "11 AM" },
+      { "time": "12 PM" },
+      { "time": "1 PM" },
+      { "time": "2 PM" },
+      { "time": "3 PM" },
+      { "time": "4 PM" }
+    ],
+    "events": [
+      { "day": "TUE", "time": "10 AM", "title": "Sick Leave", "note": "Med Checkup", "tone": "green" },
+      { "day": "TUE", "time": "2 PM", "title": "Comp-off", "note": "Personal Work", "tone": "violet" },
+      { "day": "FRI", "time": "9 AM", "title": "Casual Leave", "note": "Travel / Function", "tone": "amber" }
+    ]
+  },
+  "notifications": {
+    "title": "Notification Center",
+    "actionLabel": "Mark all as read",
+    "items": [
+      {
+        "title": "Leave Approved",
+        "message": "Your casual leave for May 20 was approved.",
+        "time": "2m ago",
+        "tone": "green",
+        "icon": "✓",
+        "unread": true
+      },
+      {
+        "title": "Leave Pending",
+        "message": "Your sick leave request is awaiting HR review.",
+        "time": "15m ago",
+        "tone": "amber",
+        "icon": "!",
+        "unread": true
+      },
+      {
+        "title": "Comp-off Under Review",
+        "message": "Manager is reviewing your comp-off request.",
+        "time": "1h ago",
+        "tone": "violet",
+        "icon": "◫",
+        "unread": true
+      },
+      {
+        "title": "Policy Update",
+        "message": "Annual leave policy for 2026 has been updated.",
+        "time": "3h ago",
+        "tone": "blue",
+        "icon": "↗",
+        "unread": true
+      },
+      {
+        "title": "Upcoming Leave",
+        "message": "You have an upcoming holiday next week.",
+        "time": "5h ago",
+        "tone": "green",
+        "icon": "■",
+        "unread": false
+      },
+      {
+        "title": "System Notification",
+        "message": "HR Portal maintenance tonight from 10 PM.",
+        "time": "8h ago",
+        "tone": "amber",
+        "icon": "!",
+        "unread": false
+      }
+    ]
+  }
+}

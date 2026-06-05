@@ -1,0 +1,59 @@
+{
+  "stats": [
+    {
+      "id": "all",
+      "label": "Total",
+      "value": "24",
+      "tone": "blue"
+    },
+    {
+      "id": "active",
+      "label": "Active",
+      "value": "12",
+      "tone": "green",
+      "highlightClass": "active-highlight"
+    },
+    {
+      "id": "scheduled",
+      "label": "Scheduled",
+      "value": "3",
+      "tone": "amber",
+      "highlightClass": "scheduled-highlight"
+    },
+    {
+      "id": "expired",
+      "label": "Expired",
+      "value": "7",
+      "tone": "red",
+      "highlightClass": "expired-highlight"
+    }
+  ],
+  "tabs": [
+    {
+      "id": "all",
+      "label": "All Announcements",
+      "shortLabel": "All",
+      "view": "employee-announcements"
+    },
+    {
+      "id": "active",
+      "label": "Active",
+      "shortLabel": "Active",
+      "view": "employee-announcements-active"
+    },
+    {
+      "id": "scheduled",
+      "label": "Scheduled",
+      "shortLabel": "Scheduled",
+      "view": "employee-announcements-scheduled",
+      "activeClass": "scheduled-tab"
+    },
+    {
+      "id": "expired",
+      "label": "Expired",
+      "shortLabel": "Expired",
+      "view": "employee-announcements-expired",
+      "activeClass": "expired-tab"
+    }
+  ]
+}

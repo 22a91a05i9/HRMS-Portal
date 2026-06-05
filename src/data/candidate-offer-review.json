@@ -1,0 +1,49 @@
+{
+  "offer": {
+    "offerId": "OFFER-2024-001",
+    "candidate": {
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "position": "Senior Software Engineer"
+    },
+    "details": {
+      "offerDate": "May 20, 2024",
+      "expiryDate": "May 30, 2024",
+      "joiningDate": "June 15, 2024",
+      "department": "Engineering",
+      "reportingTo": "Alex Morgan"
+    },
+    "compensation": {
+      "ctc": "₹18,00,000",
+      "baseSalary": "₹10,80,000",
+      "hra": "₹3,24,000",
+      "da": "₹2,16,000",
+      "grossSalary": "₹16,20,000",
+      "benefits": [
+        "Health Insurance Coverage",
+        "5 Days Leave Policy",
+        "Performance Bonus (20%)",
+        "Flexible Working Hours",
+        "Work from Home Policy",
+        "Professional Development Budget (₹50,000/year)"
+      ]
+    },
+    "terms": {
+      "employmentType": "Full-Time",
+      "noticePeriod": "30 days",
+      "probationPeriod": "3 months",
+      "confidentiality": "Yes",
+      "nonCompete": "12 months"
+    }
+  },
+  "proposedJoiningDate": {
+    "default": "June 15, 2024",
+    "alternative": null,
+    "reason": ""
+  },
+  "declarations": {
+    "acceptTerms": false,
+    "acceptConfidentiality": false,
+    "acceptNoCompete": false
+  }
+}

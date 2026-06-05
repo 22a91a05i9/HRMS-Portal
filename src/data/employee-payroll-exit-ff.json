@@ -1,0 +1,68 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "employeeId": "#EMP-1001"
+  },
+  "exitInfo": {
+    "status": "Active - No Exit",
+    "lastMessage": "You are currently an active employee. This section is for reference only."
+  },
+  "fullAndFinalTemplate": {
+    "description": "Full & Final Settlement (when applicable)",
+    "components": [
+      {
+        "item": "Last Salary",
+        "amount": "Till Last Working Day",
+        "status": "Pending"
+      },
+      {
+        "item": "Pro-rata Bonus",
+        "amount": "Based on Service",
+        "status": "Pending"
+      },
+      {
+        "item": "Encashment of Leave",
+        "amount": "Accrued Leave Balance",
+        "status": "Pending"
+      },
+      {
+        "item": "Gratuity",
+        "amount": "As per Service",
+        "status": "Not Eligible Yet"
+      },
+      {
+        "item": "PF Withdrawal",
+        "amount": "Full PF Balance",
+        "status": "Pending"
+      }
+    ]
+  },
+  "exitChecklist": [
+    {
+      "task": "Resignation Letter Submission",
+      "status": "Not Applicable"
+    },
+    {
+      "task": "Notice Period Completion",
+      "status": "Not Applicable"
+    },
+    {
+      "task": "Knowledge Transfer",
+      "status": "Not Applicable"
+    },
+    {
+      "task": "Asset Return",
+      "status": "Not Applicable"
+    },
+    {
+      "task": "Clearance Completion",
+      "status": "Not Applicable"
+    }
+  ],
+  "documentation": {
+    "separationLetter": "Not Generated",
+    "releaseOrder": "Not Generated",
+    "referenceRequest": "Available on Request"
+  }
+}

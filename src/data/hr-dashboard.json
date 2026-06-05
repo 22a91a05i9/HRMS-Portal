@@ -1,0 +1,97 @@
+{
+  "hrDashboard": {
+    "recruitmentPipeline": {
+      "totalOpenPositions": 12,
+      "candidatesInPipeline": 45,
+      "offersExtended": 8,
+      "offersAccepted": 6,
+      "timeToHire": "28 days"
+    },
+    "candidateDistribution": [
+      {
+        "stage": "Application Received",
+        "count": 15,
+        "percentage": 33
+      },
+      {
+        "stage": "Phone Screen",
+        "count": 12,
+        "percentage": 27
+      },
+      {
+        "stage": "Technical Round",
+        "count": 10,
+        "percentage": 22
+      },
+      {
+        "stage": "HR Round",
+        "count": 5,
+        "percentage": 11
+      },
+      {
+        "stage": "Offer Extended",
+        "count": 3,
+        "percentage": 7
+      }
+    ],
+    "openings": [
+      {
+        "id": "JR-2024-001",
+        "position": "Senior Software Engineer",
+        "department": "Engineering",
+        "openings": 2,
+        "applicants": 18,
+        "postedDate": "Apr 15, 2024",
+        "status": "Active"
+      },
+      {
+        "id": "JR-2024-002",
+        "position": "Data Analyst",
+        "department": "Analytics",
+        "openings": 1,
+        "applicants": 12,
+        "postedDate": "May 1, 2024",
+        "status": "Active"
+      },
+      {
+        "id": "JR-2024-003",
+        "position": "Product Manager",
+        "department": "Product",
+        "openings": 2,
+        "applicants": 15,
+        "postedDate": "May 10, 2024",
+        "status": "Active"
+      }
+    ]
+  },
+  "recentActivities": [
+    {
+      "date": "May 24, 2024",
+      "activity": "Offer Extended",
+      "candidate": "Sarah Johnson",
+      "position": "Senior Software Engineer",
+      "details": "Offer for ₹18,00,000 CTC extended"
+    },
+    {
+      "date": "May 23, 2024",
+      "activity": "Interview Scheduled",
+      "candidate": "Rajesh Singh",
+      "position": "Data Analyst",
+      "details": "HR Round scheduled for May 25, 2024"
+    },
+    {
+      "date": "May 22, 2024",
+      "activity": "Application Received",
+      "candidate": "Priya Sharma",
+      "position": "Product Manager",
+      "details": "New application received, forwarded for initial screening"
+    }
+  ],
+  "hrMetrics": {
+    "employeeStrength": 450,
+    "newJoinees": 12,
+    "exitedEmployees": 3,
+    "attritionRate": "0.67%",
+    "activeJobOpenings": 12
+  }
+}

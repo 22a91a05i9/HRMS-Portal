@@ -1,0 +1,56 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "dependents": [
+    {
+      "id": "DEP-001",
+      "name": "Rajesh Kumar",
+      "relationship": "Father",
+      "dateOfBirth": "05 Feb 1960",
+      "gender": "Male",
+      "maritalStatus": "Married",
+      "occupation": "Retired",
+      "panNumber": "XXXXX1234F",
+      "aadhaarNumber": "XXXX XXXX 5678",
+      "address": "123 Main Street, Bangalore, Karnataka 560001",
+      "nomineeStatus": "Primary Nominee",
+      "percentage": 50
+    },
+    {
+      "id": "DEP-002",
+      "name": "Priya Kumar",
+      "relationship": "Mother",
+      "dateOfBirth": "20 Aug 1965",
+      "gender": "Female",
+      "maritalStatus": "Married",
+      "occupation": "Homemaker",
+      "panNumber": "XXXXX5678F",
+      "aadhaarNumber": "XXXX XXXX 9012",
+      "address": "123 Main Street, Bangalore, Karnataka 560001",
+      "nomineeStatus": "Nominee",
+      "percentage": 0
+    },
+    {
+      "id": "DEP-003",
+      "name": "Arjun Kumar",
+      "relationship": "Brother",
+      "dateOfBirth": "10 Dec 1996",
+      "gender": "Male",
+      "maritalStatus": "Single",
+      "occupation": "Software Developer",
+      "panNumber": "XXXXX9999F",
+      "aadhaarNumber": "XXXX XXXX 3456",
+      "address": "456 Park Street, Bangalore, Karnataka 560002",
+      "nomineeStatus": "Secondary Nominee",
+      "percentage": 50
+    }
+  ],
+  "familyDeclarations": {
+    "totalDependents": 3,
+    "medicalCoverage": "Spouse + 2 Children (if applicable)",
+    "lifeInsuranceNominees": 2,
+    "lastUpdated": "Jan 15, 2024"
+  }
+}

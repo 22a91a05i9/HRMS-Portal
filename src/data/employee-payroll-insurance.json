@@ -1,0 +1,66 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "insurance": {
+    "health": [
+      {
+        "policyId": "HI-123456",
+        "provider": "HDFC Health Insurance",
+        "planName": "Comprehensive Health Plus",
+        "sumAssured": 1000000,
+        "familyCover": true,
+        "familyMembers": 4,
+        "premiumAmount": 12000,
+        "premiumFrequency": "Annual",
+        "startDate": "Jan 1, 2024",
+        "endDate": "Dec 31, 2024",
+        "status": "Active",
+        "claimsAllowed": true,
+        "pendingClaims": 0,
+        "claimedAmount": 0,
+        "remainingBenefit": 1000000
+      }
+    ],
+    "life": [
+      {
+        "policyId": "LIFE-789012",
+        "provider": "LIC (Life Insurance Corporation)",
+        "planName": "Endowment Plan",
+        "sumAssured": 500000,
+        "premiumAmount": 15000,
+        "premiumFrequency": "Annual",
+        "startDate": "Apr 1, 2018",
+        "maturityDate": "Mar 31, 2043",
+        "status": "Active",
+        "maturityBenefit": 750000,
+        "surrenderValue": 120000
+      }
+    ],
+    "groupCover": [
+      {
+        "policyId": "GI-345678",
+        "coverage": "Group Term Life Insurance",
+        "sumAssured": 1500000,
+        "premiumPaid": "By Employer",
+        "status": "Active",
+        "coverageDetails": "Coverage from date of employment"
+      }
+    ]
+  },
+  "nominees": [
+    {
+      "policyId": "HI-123456",
+      "nomineeName": "Rajesh Kumar",
+      "relationship": "Father",
+      "percentage": 50
+    },
+    {
+      "policyId": "HI-123456",
+      "nomineeName": "Arjun Kumar",
+      "relationship": "Brother",
+      "percentage": 50
+    }
+  ]
+}

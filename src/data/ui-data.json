@@ -1,0 +1,260 @@
+{
+  "storageKeys": {
+    "activeView": "hrms-active-view",
+    "userName": "hrms-user-name"
+  },
+  "defaults": {
+    "displayName": "Sanjana",
+    "activeView": "login",
+    "selectedPayslipId": "may-2024",
+    "selectedOneTimeEarningId": "bonus-apr-2024"
+  },
+  "loginContent": {
+    "title": "Login",
+    "label": "Email",
+    "placeholder": "Personal email for candidates / company email for employees",
+    "submit": "Sign In",
+    "sso": "Sign in with Microsoft"
+  },
+  "employeeProfile": {
+    "activityCard": {
+      "initialVisibleCount": 3,
+      "linkLabel": "View all",
+      "collapseLabel": "Show less",
+      "items": [
+        "Profile information updated",
+        "Leave request approved",
+        "Training module assigned",
+        "Appraisal cycle initiated"
+      ]
+    }
+  },
+  "employeePayroll": {
+    "navSections": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "label": "Dashboard",
+            "view": "employee-payroll-portal",
+            "icon": "dashboard"
+          }
+        ]
+      },
+      {
+        "title": "Profile",
+        "items": [
+          {
+            "label": "Personal Info",
+            "view": "employee-payroll-personal-info",
+            "icon": "personal"
+          },
+          {
+            "label": "Employment Info",
+            "view": "employee-payroll-employment-info",
+            "icon": "employment"
+          },
+          {
+            "label": "Bank & KYC",
+            "view": "employee-payroll-bank-kyc",
+            "icon": "bank"
+          }
+        ]
+      },
+      {
+        "title": "Payroll",
+        "items": [
+          {
+            "label": "Pay Slips",
+            "view": "employee-payroll-payslips",
+            "icon": "payslips"
+          },
+          {
+            "label": "Earnings & Arrears",
+            "view": "employee-payroll-earnings",
+            "icon": "earnings"
+          },
+          {
+            "label": "Loans & Advances",
+            "view": "employee-payroll-loans",
+            "icon": "loans"
+          }
+        ]
+      },
+      {
+        "title": "Tax",
+        "items": [
+          {
+            "label": "Tax & Form 16",
+            "view": "employee-payroll-tax-form16",
+            "icon": "tax"
+          },
+          {
+            "label": "IT Declaration",
+            "view": "employee-payroll-it-declaration",
+            "icon": "declaration"
+          }
+        ]
+      },
+      {
+        "title": "Claims",
+        "items": [
+          {
+            "label": "Reimbursements",
+            "view": "employee-payroll-reimbursements",
+            "icon": "reimbursements"
+          }
+        ]
+      },
+      {
+        "title": "Benefits",
+        "items": [
+          {
+            "label": "Insurance",
+            "view": "employee-payroll-insurance",
+            "icon": "insurance"
+          },
+          {
+            "label": "Dependents",
+            "view": "employee-payroll-dependents",
+            "icon": "dependents"
+          }
+        ]
+      },
+      {
+        "title": "Statutory",
+        "items": [
+          {
+            "label": "PF & Statutory",
+            "view": "employee-payroll-statutory",
+            "icon": "statutory"
+          }
+        ]
+      },
+      {
+        "title": "Other",
+        "items": [
+          {
+            "label": "Exit & F&F",
+            "view": "employee-payroll-exit-ff",
+            "icon": "exit"
+          },
+          {
+            "label": "Settings & Help",
+            "view": "employee-payroll-settings-help",
+            "icon": "settings"
+          }
+        ]
+      }
+    ],
+    "payslips": [
+      {
+        "id": "may-2024",
+        "month": "May",
+        "year": "2024",
+        "period": "30 May 2024",
+        "grossSalary": "Rs 1,20,000",
+        "deductions": "Rs 35,000",
+        "netPay": "Rs 85,000",
+        "payDate": "30 May 2024",
+        "status": "Paid",
+        "fiscalYear": "FY 2024-25",
+        "employee": "__DISPLAY_NAME__",
+        "employeeId": "EMP12345",
+        "role": "Data Analyst",
+        "earnings": [
+          { "label": "Basic Salary", "amount": "Rs 50,000" },
+          { "label": "House Rent Allowance (HRA)", "amount": "Rs 25,000" },
+          { "label": "Allowances", "amount": "Rs 30,000" },
+          { "label": "Bonus", "amount": "Rs 15,000" }
+        ],
+        "deductionsList": [
+          { "label": "Provident Fund (PF)", "amount": "Rs 5,000" },
+          { "label": "Tax Deducted at Source (TDS)", "amount": "Rs 25,000" },
+          { "label": "Insurance Premium", "amount": "Rs 5,000" }
+        ]
+      },
+      {
+        "id": "apr-2024",
+        "month": "Apr",
+        "year": "2024",
+        "period": "30 Apr 2024",
+        "grossSalary": "Rs 1,20,000",
+        "deductions": "Rs 34,500",
+        "netPay": "Rs 85,500",
+        "payDate": "30 Apr 2024",
+        "status": "Paid",
+        "fiscalYear": "FY 2024-25",
+        "employee": "__DISPLAY_NAME__",
+        "employeeId": "EMP12345",
+        "role": "Data Analyst",
+        "earnings": [
+          { "label": "Basic Salary", "amount": "Rs 50,000" },
+          { "label": "House Rent Allowance (HRA)", "amount": "Rs 25,000" },
+          { "label": "Allowances", "amount": "Rs 30,000" },
+          { "label": "Bonus", "amount": "Rs 15,000" }
+        ],
+        "deductionsList": [
+          { "label": "Provident Fund (PF)", "amount": "Rs 5,000" },
+          { "label": "Tax Deducted at Source (TDS)", "amount": "Rs 24,500" },
+          { "label": "Insurance Premium", "amount": "Rs 5,000" }
+        ]
+      }
+    ],
+    "oneTimeEarningsSummary": [
+      { "title": "Total One-time Earnings", "amount": "Rs 5,52,000", "note": "Total one-time earnings", "tag": "FY 24-25", "tone": "blue", "icon": "Rs " },
+      { "title": "Bonus", "amount": "Rs 3,50,000", "note": "Bonuses in FY 2024-25", "tag": "Bonus", "tone": "amber", "icon": "*" },
+      { "title": "Relocation Allowance", "amount": "Rs 1,20,000", "note": "Relocation allowance", "tag": "Relocation", "tone": "violet", "icon": "" },
+      { "title": "Arrears Received", "amount": "Rs 22,000", "note": "Arrears received", "tag": "Arrears", "tone": "orange", "icon": "" },
+      { "title": "LTA Claims", "amount": "Rs 60,000", "note": "LTA claims", "tag": "LTA", "tone": "mint", "icon": "" }
+    ],
+    "earningFilters": ["All", "Bonus", "Relocation", "Gratuity", "Arrears", "LTA"],
+    "earningTransactions": [
+      { "id": "bonus-apr-2024", "title": "Performance Bonus", "subtitle": "Annual performance bonus", "date": "15 Apr 2024", "amount": "Rs 3,50,000", "taxImpact": "Taxable", "taxTone": "taxable", "type": "Bonus", "typeTone": "bonus" },
+      { "id": "relocation-may-2024", "title": "Relocation Allowance", "subtitle": "City transfer reimbursement", "date": "01 May 2024", "amount": "Rs 1,20,000", "taxImpact": "Exempt", "taxTone": "exempt", "type": "Relocation", "typeTone": "relocation" }
+    ]
+  },
+  "payrollAdmin": {
+    "sidebarSections": [
+      ["Main", [["Dashboard", "chart", "employee-payroll-admin"]]],
+      ["Payroll", [["Overview", "doc", "employee-payroll-admin-overview"], ["Processing", "check", "employee-payroll-admin-processing"], ["Reports", "bars", "employee-payroll-admin-reports"]]],
+      ["Claims", [["Reimbursements", "card", "employee-payroll-admin-reimbursements"], ["Approvals", "stamp", "employee-payroll-admin-approvals"]]],
+      ["Compliance", [["PF / ESI", "shield", "employee-payroll-admin-pf-esi"]]],
+      ["Settings", [["Settings", "gear", "employee-payroll-admin"]]]
+    ],
+    "dashboard": {
+      "steps": [["Data Sync", "Completed", "done"], ["Calculation", "Completed", "done"], ["Validation", "Completed", "done"], ["Approval", "In Progress", "active"], ["Disbursement", "Pending", ""]],
+      "alerts": [["Salary spike detected", "2 employees require review", "2", "red"], ["Missing bank details", "3 employees pending update", "3", "amber"], ["Timesheet not submitted", "5 employees pending submission", "5", "amber"], ["Reimbursement over policy", "1 claim requires auditor review", "1", "blue"]],
+      "runs": [["May 2025", "120", "In Progress", "-", "->"], ["Apr 2025", "118", "Completed", "Apr 28, 2025", "doc"], ["Mar 2025", "115", "Completed", "Mar 29, 2025", "doc"]],
+      "metricIcons": ["users", "clock", "flag"],
+      "metrics": [
+        { "label": "Total Employees", "value": "120", "note": "+4.3% vs Apr 2025" },
+        { "label": "Pending Approvals", "value": "3", "note": "+1 vs Apr 2025" },
+        { "label": "Payroll Flags", "value": "6", "note": "+2 vs Apr 2025" }
+      ]
+    },
+    "overview": {
+      "metrics": [["Total Employees", "120", "employees", "May 2025 payroll cycle", "users"], ["Processed Employees", "114", "95%", "of total employees", "success"], ["Pending Approvals", "3", "Action needed", "awaiting auditor review", "clock"], ["Flagged Employees", "6", "Review required", "issues detected this cycle", "flag"]],
+      "employees": [["Rahul Sharma", "Engineering | Employee ID: #EMP-1042", "Salary Spike", "Issue: Salary spike (+40%) vs last month"], ["Amit Verma", "Sales | Employee ID: #EMP-0978", "Missing Bank", "Issue: Missing bank details"], ["Karan Patel", "Operations | Employee ID: #EMP-1103", "Policy Violation", "Issue: Reimbursement over policy limit"]]
+    },
+    "processing": {
+      "metrics": [["Gross Payroll", "Rs 2.45 Cr", "+6.2%", "vs last month", "users"], ["Net Disbursal", "Rs 1.98 Cr", "+5.4%", "vs last month", "success"], ["Total Deductions", "Rs 47 L", "-3.1%", "vs last month", "clock"], ["Pending Actions", "6", "+2", "from last run", "flag"]],
+      "employees": [["Rahul Sharma", "Engineering", "Rs 1,50,000", "Rs 18,000", "Rs 6,000", "Rs 1,26,000", "Under Review", "Resolve Issue"], ["Priya Mehta", "HR", "Rs 90,000", "Rs 10,000", "Rs 4,000", "Rs 76,000", "Approved", "View"]],
+      "actions": [["Missing bank details", "3 employees", "3", "red"], ["TDS declaration pending", "2 employees", "2", "amber"], ["Approval pending", "1 employee", "1", "blue"]]
+    },
+    "reports": {
+      "metrics": [["Total Reports Generated", "18", "Reports", "For May 2025 payroll cycle", "users"], ["Statutory Reports", "6", "Reports", "PF, ESI, TDS and compliance", "success"], ["Last Generated", "May 25, 2025", "at 10:30 AM", "Auto-generated", "clock"]],
+      "reports": [["Payroll Summary - May 2025", "Full payroll summary for the month", "Payroll", "May 25, 2025 10:30 AM"], ["Payslip Batch - May 2025", "Batch payslips for all employees", "Payroll", "May 25, 2025 10:30 AM"]],
+      "compliance": [["PF Report", "Provident Fund - May 2025", "Employee Contribution", "Rs 22.48 L", "Employer Contribution", "Rs 14.36 L"], ["ESI Report", "Employee State Insurance - May 2025", "Employer Contribution", "Rs 4.12 L", "Employee Contribution", "Rs 1.03 L"]]
+    },
+    "reimbursements": {
+      "metrics": [["Total Claims", "42", "This Month", "users"], ["Pending Approval", "12", "Awaiting Review", "clock"], ["Approved", "25", "This Month", "success"], ["Rejected", "5", "This Month", "flag"], ["Total Amount", "Rs 1,42,350", "This Month", "rupee"]],
+      "claimTypes": [["Travel", 16, "blue"], ["Food", 10, "orange"], ["Medical", 7, "red"], ["Internet", 6, "green"], ["LTA", 3, "purple"]],
+      "activities": [["New claim submitted by Sneha Iyer", "Medical - Rs 4,500 - 10:30 AM", "blue"], ["Claim CLM-2025-0038 approved", "Priya Mehta - Rs 999 - Yesterday", "green"]]
+    },
+    "approvals": {
+      "metrics": [["Pending Approval", "12", "Awaiting", "clock"], ["Approved", "25", "+4 today", "success"], ["Rejected", "5", "Policy", "flag"], ["On Hold", "2", "Review", "users"]],
+      "claims": [["CLM-2025-0042", "Rahul Sharma", "Travel", "Rs.3,200", "Apr 28, 2025", "Pending", "None"], ["CLM-2025-0045", "Sneha Iyer", "Medical", "Rs.8,500", "Apr 25, 2025", "Pending", "High Amount"]]
+    }
+  }
+}

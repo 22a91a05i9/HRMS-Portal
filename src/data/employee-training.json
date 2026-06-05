@@ -1,0 +1,1055 @@
+{
+  "brand": {
+    "name": "EduFlow",
+    "copyright": "© 2024 LearnFlow. All rights reserved."
+  },
+  "user": {
+    "name": "Alex Carter",
+    "role": "Product Designer",
+    "department": "Account Settings"
+  },
+  "searchPlaceholder": "Search courses, skills, or paths...",
+  "hero": {
+    "title": "Welcome back, Alex!",
+    "subtitle": "You're making great progress. You've completed 75% of your monthly learning goal."
+  },
+  "sidebar": [
+    {
+      "title": "Learning",
+      "items": [
+        { "id": "dashboard", "label": "Dashboard", "active": true, "badge": "" },
+        { "id": "my-learning", "label": "My Learning", "active": false, "badge": "" },
+        { "id": "course-catalog", "label": "Course Catalog", "active": false, "badge": "" },
+        { "id": "learning-paths", "label": "Learning Paths", "active": false, "badge": "" },
+        { "id": "certificates", "label": "My Certificates", "active": false, "badge": "" },
+        { "id": "history", "label": "Learning History", "active": false, "badge": "" },
+        { "id": "saved", "label": "Saved Courses", "active": false, "badge": "" }
+      ]
+    },
+    {
+      "title": "Performance",
+      "items": [
+        { "id": "skills", "label": "Skills", "active": false, "badge": "" },
+        { "id": "assessments", "label": "Assessments", "active": false, "badge": "" },
+        { "id": "goals", "label": "Goals", "active": false, "badge": "" }
+      ]
+    },
+    {
+      "title": "Support",
+      "items": [
+        { "id": "help", "label": "Help & Support", "active": false, "badge": "" },
+        { "id": "faqs", "label": "FAQs", "active": false, "badge": "" },
+        { "id": "announcements", "label": "Announcements", "active": false, "badge": "2" }
+      ]
+    }
+  ],
+  "stats": [
+    { "label": "Assigned Courses", "value": "06", "tone": "blue" },
+    { "label": "In Progress", "value": "03", "tone": "violet" },
+    { "label": "Completed", "value": "08", "tone": "green" },
+    { "label": "Overdue", "value": "01", "tone": "red" }
+  ],
+  "continueLearning": {
+    "title": "Continue Learning",
+    "link": "View all",
+    "courses": [
+      {
+        "title": "Data Security Basics",
+        "module": "Module 4: Password Management",
+        "status": "IN PROGRESS",
+        "statusTone": "blue",
+        "progress": 65,
+        "action": "Continue",
+        "visual": "security"
+      },
+      {
+        "title": "Effective Communication",
+        "module": "Module 2: Non-verbal Cues",
+        "status": "PAUSED",
+        "statusTone": "amber",
+        "progress": 20,
+        "action": "Continue",
+        "visual": "communication"
+      },
+      {
+        "title": "Excel for Beginners",
+        "module": "Module 1: Basic Formulas",
+        "status": "IN PROGRESS",
+        "statusTone": "blue",
+        "progress": 85,
+        "action": "Continue",
+        "visual": "excel"
+      }
+    ]
+  },
+  "recommended": {
+    "title": "Recommended for You",
+    "courses": [
+      {
+        "title": "Time Management",
+        "category": "Productivity",
+        "description": "Master the art of effective time management and boost your daily productivity with proven frameworks.",
+        "duration": "2h 45m",
+        "level": "Beginner",
+        "rating": "4.8",
+        "visual": "time"
+      },
+      {
+        "title": "Leadership Essentials",
+        "category": "Soft Skills",
+        "description": "Learn how to inspire and guide teams through effective leadership strategies and emotional intelligence.",
+        "duration": "4h 15m",
+        "level": "Intermediate",
+        "rating": "4.9",
+        "visual": "leadership"
+      },
+      {
+        "title": "Goal Setting",
+        "category": "Personal Growth",
+        "description": "Define clear, actionable goals and create a roadmap for your career success with SMART criteria.",
+        "duration": "3h 30m",
+        "level": "All levels",
+        "rating": "4.7",
+        "visual": "goals"
+      },
+      {
+        "title": "Cybersecurity 101",
+        "category": "Security",
+        "description": "Essential practices for maintaining a secure digital environment in the modern workplace.",
+        "duration": "3h 00m",
+        "level": "Beginner",
+        "rating": "4.8",
+        "visual": "cyber"
+      }
+    ]
+  },
+  "streak": {
+    "days": "5",
+    "caption": "Keep it up! You're in the top 10% this week.",
+    "week": [
+      { "label": "Mon", "active": true },
+      { "label": "Tue", "active": true },
+      { "label": "Wed", "active": true },
+      { "label": "Thu", "active": true },
+      { "label": "Fri", "active": true },
+      { "label": "Sat", "active": false },
+      { "label": "Sun", "active": false }
+    ]
+  },
+  "deadlines": [
+    { "month": "OCT", "day": "01", "title": "Q3 Compliance Review", "status": "OVERDUE", "note": "Course Assessment", "tone": "red" },
+    { "month": "OCT", "day": "15", "title": "Company Privacy Policy", "status": "MANDATORY", "note": "Documentation", "tone": "slate" }
+  ],
+  "quickLinks": [
+    { "label": "All Courses" },
+    { "label": "Achievements" }
+  ],
+  "footerLinks": ["Privacy Policy", "Terms of Service", "Support"]
+  ,
+  "myLearning": {
+    "title": "My Learning",
+    "subtitle": "Track your learning progress and continue where you left off.",
+    "tabs": [
+      { "label": "In Progress", "count": "3", "active": true },
+      { "label": "Completed", "count": "8", "active": false },
+      { "label": "Overdue", "count": "4", "active": false },
+      { "label": "Favorites", "count": "4", "active": false },
+      { "label": "Learning Paths", "count": "2", "active": false }
+    ],
+    "searchPlaceholder": "Search in my learning...",
+    "sortLabel": "Recently Accessed",
+    "courses": [
+      {
+        "title": "Data Security Basics 2024",
+        "due": "Due: Oct 15, 2024",
+        "timeLeft": "45 min left",
+        "progress": 60,
+        "action": "Continue",
+        "tone": "blue",
+        "visual": "security"
+      },
+      {
+        "title": "Effective Communication",
+        "due": "Due: Nov 02, 2024",
+        "timeLeft": "2h 15m left",
+        "progress": 40,
+        "action": "Continue",
+        "tone": "violet",
+        "visual": "communication"
+      },
+      {
+        "title": "Excel for Beginners",
+        "due": "Due: Dec 10, 2024",
+        "timeLeft": "4h 30m left",
+        "progress": 25,
+        "action": "Continue",
+        "tone": "green",
+        "visual": "excel",
+        "tag": "NEW"
+      }
+    ],
+    "pagination": {
+      "summary": "Showing 1 to 3 of 3 courses",
+      "current": "1"
+    },
+    "overview": {
+      "title": "Your Progress Overview",
+      "percent": "50%",
+      "label": "Overall Progress",
+      "legend": [
+        { "label": "Completed", "value": "8", "tone": "green" },
+        { "label": "In Progress", "value": "3", "tone": "blue" },
+        { "label": "Overdue", "value": "1", "tone": "red" }
+      ],
+      "link": "View detailed progress"
+    },
+    "summaryCards": [
+      { "label": "Total Courses", "value": "12", "tone": "blue" },
+      { "label": "Total Hours", "value": "24h 30m", "tone": "orange" },
+      { "label": "Current Streak", "value": "5 days", "tone": "pink" }
+    ],
+    "recommendations": {
+      "title": "Recommended for You",
+      "items": [
+        {
+          "title": "Time Management Mastery",
+          "duration": "2.5h",
+          "level": "Beginner",
+          "rating": "4.8",
+          "visual": "time"
+        },
+        {
+          "title": "Goal Setting for Success",
+          "duration": "1.8h",
+          "level": "Intermediate",
+          "rating": "4.6",
+          "visual": "goals"
+        }
+      ],
+      "action": "See All Recommendations"
+    },
+    "completed": {
+      "searchPlaceholder": "Filter completed courses...",
+      "sortLabel": "Sort by: Completion Date",
+      "categoryLabel": "All Categories",
+      "pagination": {
+        "summary": "Showing 1-5 of 8 completed courses",
+        "current": "1",
+        "pages": ["1", "2"]
+      },
+      "courses": [
+        {
+          "title": "Workplace Safety Essentials",
+          "completedDate": "Oct 12, 2023",
+          "duration": "2h 15m",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "visual": "workplace",
+          "certificate": {
+            "id": "CERT-WS-2023-1042",
+            "title": "Certificate of Completion",
+            "course": "Workplace Safety Essentials",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Oct 12, 2023",
+            "duration": "2h 15m",
+            "score": "96%",
+            "credential": "Verified Credential",
+            "skills": ["Safety Protocols", "Incident Response", "Workplace Compliance"]
+          }
+        },
+        {
+          "title": "Customer Service Excellence",
+          "completedDate": "Sep 28, 2023",
+          "duration": "4h 30m",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "visual": "customer",
+          "menuOpen": true,
+          "certificate": {
+            "id": "CERT-CS-2023-0928",
+            "title": "Certificate of Completion",
+            "course": "Customer Service Excellence",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Sep 28, 2023",
+            "duration": "4h 30m",
+            "score": "94%",
+            "credential": "Verified Credential",
+            "skills": ["Customer Empathy", "Conflict Resolution", "Service Quality"]
+          }
+        },
+        {
+          "title": "Data Privacy Fundamentals",
+          "completedDate": "Aug 15, 2023",
+          "duration": "1h 45m",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "visual": "privacy",
+          "certificate": {
+            "id": "CERT-DP-2023-0815",
+            "title": "Certificate of Completion",
+            "course": "Data Privacy Fundamentals",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Aug 15, 2023",
+            "duration": "1h 45m",
+            "score": "98%",
+            "credential": "Verified Credential",
+            "skills": ["Data Privacy", "Access Control", "Compliance Basics"]
+          }
+        },
+        {
+          "title": "Time Management Mastery",
+          "completedDate": "Jul 03, 2023",
+          "duration": "3h 20m",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "visual": "hourglass",
+          "certificate": {
+            "id": "CERT-TM-2023-0703",
+            "title": "Certificate of Completion",
+            "course": "Time Management Mastery",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Jul 03, 2023",
+            "duration": "3h 20m",
+            "score": "92%",
+            "credential": "Verified Credential",
+            "skills": ["Prioritization", "Planning", "Productivity"]
+          }
+        },
+        {
+          "title": "Diversity & Inclusion Basics",
+          "completedDate": "Jun 12, 2023",
+          "duration": "2h 00m",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "visual": "diversity",
+          "certificate": {
+            "id": "CERT-DI-2023-0612",
+            "title": "Certificate of Completion",
+            "course": "Diversity & Inclusion Basics",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Jun 12, 2023",
+            "duration": "2h 00m",
+            "score": "95%",
+            "credential": "Verified Credential",
+            "skills": ["Inclusive Culture", "Bias Awareness", "Team Respect"]
+          }
+        }
+      ],
+      "overview": {
+        "title": "Progress Overview",
+        "total": "12",
+        "label": "Total Tasks",
+        "metrics": [
+          { "label": "XP Earned", "value": "2,450", "tone": "blue" },
+          { "label": "Badges", "value": "14", "tone": "violet" }
+        ]
+      },
+      "menuActions": [
+        { "label": "View Details", "tone": "slate" },
+        { "label": "Share Certificate", "tone": "blue" },
+        { "label": "Add to Favorites", "tone": "slate" },
+        { "label": "Remove from List", "tone": "red" }
+      ],
+      "detailsFeedback": {
+        "title": "Course Details & Feedback",
+        "completedOn": "Oct 10, 2024",
+        "duration": "1 hr 30 min",
+        "status": "COMPLETED",
+        "continueTitle": "Continue Learning",
+        "continueText": "You've completed this course. You can restart or continue from where you left off.",
+        "startLabel": "Start Course",
+        "startNote": "Start from the beginning",
+        "resumeLabel": "Resume Course",
+        "resumeNote": "Continue from where you left off (60% completed)",
+        "aboutTitle": "About this course",
+        "about": "This comprehensive course covers essential workplace safety protocols designed to minimize risk and ensure a secure environment for all employees. You'll learn about hazard identification, emergency procedures, ergonomics, and legal compliance standards.",
+        "facts": [
+          { "label": "Provider", "value": "Global Safety Compliance" },
+          { "label": "Level", "value": "Beginner" },
+          { "label": "Category", "value": "Compliance & Safety" },
+          { "label": "Language", "value": "English (US)" },
+          { "label": "Certificate", "value": "Verified Badge" }
+        ],
+        "feedbackTitle": "Your Rating & Feedback",
+        "feedbackText": "Rate your experience with this course.",
+        "placeholder": "Share your thoughts about the instructor, course content, or general experience...",
+        "submitLabel": "Submit Feedback",
+        "reviewsTitle": "Ratings & Reviews (42)",
+        "rating": "4.6",
+        "reviewCount": "42 REVIEWS",
+        "ratingBreakdown": [
+          { "stars": "5", "percent": "62%", "width": 62 },
+          { "stars": "4", "percent": "24%", "width": 24 },
+          { "stars": "3", "percent": "10%", "width": 10 },
+          { "stars": "2", "percent": "2%", "width": 2 },
+          { "stars": "1", "percent": "2%", "width": 2 }
+        ],
+        "reviews": [
+          { "name": "Jessica Miller", "date": "2 days ago", "rating": "★★★★★", "text": "The content was very well structured and easy to follow. The module on ergonomics was particularly helpful for my home office setup. Highly recommend!" },
+          { "name": "David Thompson", "date": "1 week ago", "rating": "★★★★☆", "text": "Great refresher on workplace standards. The quizzes at the end of each module helped reinforce the main points." }
+        ]
+      }
+    },
+    "favorites": {
+      "searchPlaceholder": "Filter favorite courses...",
+      "sortLabel": "Recently Added",
+      "categoryLabel": "All Categories",
+      "notice": {
+        "text": "Your favorite courses for quick access and continued learning.",
+        "tone": "blue"
+      },
+      "pagination": {
+        "summary": "Showing 1-4 of 4 favorite courses",
+        "current": "1",
+        "pages": ["1"]
+      },
+      "courses": [
+        {
+          "title": "Workplace Safety Essentials",
+          "meta": "2h 30m",
+          "category": "Health & Safety",
+          "progress": 100,
+          "status": "COMPLETED",
+          "action": "View Certificate",
+          "tone": "green",
+          "visual": "construction",
+          "certificate": {
+            "id": "CERT-WS-2023-1042",
+            "title": "Certificate of Completion",
+            "course": "Workplace Safety Essentials",
+            "issuedTo": "Alex Carter",
+            "issuedBy": "EduFlow Learning Academy",
+            "completedOn": "Oct 12, 2023",
+            "duration": "2h 30m",
+            "score": "96%",
+            "credential": "Verified Credential",
+            "skills": ["Safety Protocols", "Hazard Awareness", "Workplace Compliance"]
+          }
+        },
+        {
+          "title": "Customer Service Excellence",
+          "meta": "4h 15m",
+          "category": "Soft Skills",
+          "progress": 65,
+          "status": "IN PROGRESS",
+          "action": "Continue Course",
+          "tone": "blue",
+          "visual": "service"
+        },
+        {
+          "title": "Data Privacy Fundamentals",
+          "meta": "3h 00m",
+          "category": "Compliance",
+          "progress": 25,
+          "status": "IN PROGRESS",
+          "action": "Continue Course",
+          "tone": "blue",
+          "visual": "privacy"
+        },
+        {
+          "title": "Time Management Mastery",
+          "meta": "1h 45m",
+          "category": "Productivity",
+          "progress": 0,
+          "status": "NOT STARTED",
+          "action": "Start Course",
+          "tone": "slate",
+          "visual": "desk"
+        }
+      ],
+      "overview": {
+        "title": "Progress Overview",
+        "total": "12",
+        "label": "Total Tasks",
+        "metrics": [
+          { "label": "XP Earned", "value": "2,450", "tone": "blue" },
+          { "label": "Badges", "value": "14", "tone": "violet" },
+          { "label": "Hours", "value": "42.5h", "tone": "slate" },
+          { "label": "Avg Score", "value": "84%", "tone": "slate" }
+        ],
+        "streak": { "label": "Daily Streak", "value": "12 Days" }
+      },
+      "recommendations": {
+        "title": "Recommended",
+        "link": "See All",
+        "items": [
+          { "title": "Strategic Thinking", "duration": "2h 45m", "rating": "4.8", "visual": "strategy" },
+          { "title": "Goal Setting for Success", "duration": "1h 20m", "rating": "4.9", "visual": "goals" }
+        ]
+      }
+    },
+    "overdue": {
+      "searchPlaceholder": "Search my courses...",
+      "sortLabel": "Sort by: Most Overdue",
+      "categoryLabel": "All Categories",
+      "notice": {
+        "title": "Course Completion Required",
+        "text": "These courses are overdue. Complete them to stay on track and maintain your progress.",
+        "tone": "red"
+      },
+      "pagination": {
+        "summary": "Showing 1-4 of 4 overdue courses",
+        "current": "1",
+        "pages": ["1"]
+      },
+      "courses": [
+        {
+          "title": "Workplace Safety Essentials",
+          "startedOn": "Started on Oct 12, 2023",
+          "due": "Due 5 days ago",
+          "progress": 45,
+          "status": "OVERDUE",
+          "action": "Continue Course",
+          "tone": "red",
+          "visual": "training"
+        },
+        {
+          "title": "Customer Service Excellence",
+          "startedOn": "Started on Oct 20, 2023",
+          "due": "Due 3 days ago",
+          "progress": 70,
+          "status": "OVERDUE",
+          "action": "Continue Course",
+          "tone": "red",
+          "visual": "coaching"
+        },
+        {
+          "title": "Data Privacy Fundamentals",
+          "startedOn": "Started on Nov 02, 2023",
+          "due": "Due 1 day ago",
+          "progress": 12,
+          "status": "OVERDUE",
+          "action": "Continue Course",
+          "tone": "red",
+          "visual": "lock"
+        },
+        {
+          "title": "Time Management Mastery",
+          "startedOn": "Started on Sep 15, 2023",
+          "due": "Due 8 days ago",
+          "progress": 90,
+          "status": "OVERDUE",
+          "action": "Continue Course",
+          "tone": "red",
+          "visual": "clock"
+        }
+      ],
+      "overview": {
+        "title": "Progress Overview",
+        "total": "12",
+        "label": "Total Tasks",
+        "metrics": [
+          { "label": "XP Earned", "value": "2,450", "tone": "blue" },
+          { "label": "Badges", "value": "14", "tone": "violet" },
+          { "label": "Hours", "value": "42.5h", "tone": "slate" },
+          { "label": "Avg Score", "value": "84%", "tone": "slate" }
+        ],
+        "streak": { "label": "Daily Streak", "value": "12 Days" }
+      },
+      "recommendations": {
+        "title": "Recommended",
+        "link": "See All",
+        "items": [
+          { "title": "Strategic Thinking", "duration": "2h 45m", "rating": "4.8", "visual": "strategy" },
+          { "title": "Goal Setting for Success", "duration": "1h 20m", "rating": "4.9", "visual": "goals" }
+        ],
+        "action": "See All Recommendations"
+      }
+    }
+  },
+  "learningPaths": {
+    "title": "Learning Paths",
+    "subtitle": "Follow structured learning journeys and achieve your goals.",
+    "searchPlaceholder": "Search learning paths...",
+    "levelLabel": "All Levels",
+    "progressLink": "View Progress Details",
+    "enrolledTitle": "Enrolled Learning Paths",
+    "enrolledBadge": "3",
+    "enrolled": [
+      {
+        "title": "Leadership Development Path",
+        "description": "Master essential leadership skills, from strategic thinking to team management and communication.",
+        "status": "IN PROGRESS",
+        "progress": 60,
+        "courses": "8 Courses",
+        "duration": "24h 30m",
+        "level": "Intermediate",
+        "visual": "leadership"
+      },
+      {
+        "title": "Cybersecurity Fundamentals",
+        "description": "Learn the basics of network security, cryptography, and risk management to protect systems.",
+        "status": "IN PROGRESS",
+        "progress": 35,
+        "courses": "6 Courses",
+        "duration": "18h 15m",
+        "level": "Beginner",
+        "visual": "security"
+      },
+      {
+        "title": "Data Analytics Path",
+        "description": "From Excel to SQL and Python, discover how to extract insights from data and drive business decisions.",
+        "status": "IN PROGRESS",
+        "progress": 45,
+        "courses": "7 Courses",
+        "duration": "20h 45m",
+        "level": "Beginner",
+        "visual": "analytics"
+      }
+    ],
+    "allTitle": "All Learning Paths",
+    "paths": [
+      { "title": "Project Management Fundamentals", "description": "Master the art of planning, executing, and closing projects efficiently using industry-standard methodologies.", "status": "NOT STARTED", "duration": "5 Courses - 12h", "progress": 0, "tone": "blue" },
+      { "title": "Full Stack Web Development", "description": "Comprehensive journey from HTML/CSS to advanced backend systems with Node.js and React.", "status": "ADVANCED", "duration": "12 Courses - 48h", "progress": 0, "tone": "violet" },
+      { "title": "Digital Marketing Mastery", "description": "Explore SEO, SEM, social media strategy, and data-driven marketing to grow businesses online.", "status": "NOT STARTED", "duration": "8 Courses - 22h", "progress": 0, "tone": "orange" },
+      { "title": "AI & Machine Learning Basics", "description": "Dive into the world of artificial intelligence and build your first predictive models using Python.", "status": "NOT STARTED", "duration": "10 Courses - 35h", "progress": 0, "tone": "purple" },
+      { "title": "UI/UX Design Path", "description": "Learn human-centered design principles and master industry tools like Figma to create stunning interfaces.", "status": "NOT STARTED", "duration": "6 Courses - 18h", "progress": 0, "tone": "pink" }
+    ],
+    "pagination": {
+      "summary": "Showing 1-5 of 12 learning paths",
+      "current": "1",
+      "pages": ["1", "2", "3"]
+    }
+  },
+  "certificates": {
+    "title": "My Certificates",
+    "subtitle": "View and download your earned certificates.",
+    "searchPlaceholder": "Search certificates...",
+    "categoryLabel": "All Categories",
+    "statusLabel": "All Status",
+    "sortLabel": "Sort by: Recently Earned",
+    "items": [
+      { "title": "Data Analytics Fundamentals", "duration": "20h 45m", "level": "Beginner", "issued": "May 15, 2024", "id": "CERT-DAF-2024-1029", "visual": "analytics" },
+      { "title": "Cybersecurity Essentials", "duration": "18h 30m", "level": "Intermediate", "issued": "May 10, 2024", "id": "CERT-CSE-2024-1032", "visual": "security" },
+      { "title": "UI/UX Design Principles", "duration": "15h 20m", "level": "Beginner", "issued": "May 5, 2024", "id": "CERT-UIX-2024-1011", "visual": "design" },
+      { "title": "Python Programming", "duration": "25h 30m", "level": "Intermediate", "issued": "Apr 28, 2024", "id": "CERT-PY-2024-1012", "visual": "python" },
+      { "title": "Digital Marketing Basics", "duration": "12h 10m", "level": "Beginner", "issued": "Apr 20, 2024", "id": "CERT-DM-2024-1079", "visual": "marketing" }
+    ],
+    "pagination": {
+      "summary": "Showing 1-5 of 12 certificates",
+      "current": "1",
+      "pages": ["1", "2", "3"]
+    },
+    "analytics": [
+      { "label": "Total Earned", "value": "12", "note": "15% of your target goal reached", "tone": "blue" },
+      { "label": "Average Score", "value": "94%", "note": "Nice! Average score improved by 8%", "tone": "green" },
+      { "label": "Learning Streak", "value": "24 Days", "note": "Keep it up! Next milestone in 6 days", "tone": "orange" }
+    ],
+    "timeline": {
+      "title": "Certification Timeline",
+      "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+      "values": [2, 4, 3, 6, 8, 12]
+    }
+  },
+  "savedCourses": {
+    "title": "Saved Courses",
+    "subtitle": "Courses you've saved for later. Start learning whenever you're ready.",
+    "searchPlaceholder": "Search saved courses...",
+    "sortLabel": "Sort by: Recently Saved",
+    "items": [
+      { "title": "Data Analytics Fundamentals", "description": "Master the core concepts of data interpretation and visualization using modern tools.", "duration": "20h 45m", "level": "Beginner", "rating": "4.8", "reviews": "1.2k", "badge": "BESTSELLER", "visual": "analytics" },
+      { "title": "Cybersecurity Essentials", "description": "Protect digital assets by learning fundamental security protocols and threat prevention.", "duration": "18h 30m", "level": "Intermediate", "rating": "4.7", "reviews": "980", "badge": "BESTSELLER", "visual": "security" },
+      { "title": "UI/UX Design Principles", "description": "Create stunning and user-friendly interfaces with practical design theory and Figma tools.", "duration": "15h 20m", "level": "Beginner", "rating": "4.6", "reviews": "850", "badge": "BESTSELLER", "visual": "design" },
+      { "title": "Excel for Beginners", "description": "Master the basics of data organization, formulas, and chart creation in Microsoft Excel.", "duration": "10h 15m", "level": "Beginner", "rating": "4.5", "reviews": "700", "visual": "excel" },
+      { "title": "Digital Marketing Basics", "description": "Understand the digital landscape and how to drive growth through SEO, social media, and ads.", "duration": "12h 10m", "level": "Beginner", "rating": "4.6", "reviews": "650", "visual": "marketing" },
+      { "title": "Python Programming", "description": "Deep dive into Python syntax, data structures, and automation scripting for real-world use.", "duration": "25h 30m", "level": "Intermediate", "rating": "4.8", "reviews": "1.5k", "visual": "python" }
+    ],
+    "pagination": {
+      "summary": "Showing 1-6 of 6 saved courses",
+      "current": "1",
+      "pages": ["1"]
+    }
+  },
+  "courseCatalog": {
+    "title": "Course Catalog",
+    "subtitle": "Explore a wide range of courses and start learning today.",
+    "searchPlaceholder": "Search courses...",
+    "categoryLabel": "All Categories",
+    "sortLabel": "Popular",
+    "categories": [
+      { "label": "Business", "count": "128", "active": false },
+      { "label": "Technology", "count": "166", "active": true },
+      { "label": "Data Science", "count": "92", "active": false },
+      { "label": "Design", "count": "78", "active": false },
+      { "label": "Personal Development", "count": "84", "active": false }
+    ],
+    "courses": [
+      { "title": "Data Analytics Fundamentals for Decision Makers", "category": "Data Analytics", "duration": "12h 30m", "level": "Beginner", "rating": "4.9", "description": "Master the core concepts of data analysis and start making data-driven decisions.", "badge": "BESTSELLER", "visual": "analytics" },
+      { "title": "Cybersecurity Essentials: Protecting Your Data", "category": "Cybersecurity", "duration": "8h 45m", "level": "Intermediate", "rating": "4.8", "description": "Learn how to defend systems and networks from digital attacks in this practical course.", "badge": "", "visual": "security" },
+      { "title": "UI/UX Design Principles & Case Studies", "category": "Design", "duration": "15h 20m", "level": "All Levels", "rating": "4.9", "description": "Master the visual language and user experience design for web and mobile products.", "badge": "BESTSELLER", "visual": "design" },
+      { "title": "Python Programming: Master the Language", "category": "Development", "duration": "22h 40m", "level": "Advanced", "rating": "4.9", "description": "The complete Python bootcamp for developers, from basics to automation.", "badge": "BESTSELLER", "visual": "python" },
+      { "title": "Microsoft Excel: From Zero to Hero", "category": "Productivity", "duration": "6h 15m", "level": "Beginner", "rating": "4.7", "description": "Everything you need to know to become proficient in Excel formulas and reporting.", "badge": "", "visual": "excel" },
+      { "title": "Digital Marketing Basics & Growth Hacking", "category": "Marketing", "duration": "10h 00m", "level": "Beginner", "rating": "4.6", "description": "Launch your career in digital marketing with SEO, SEM, and campaign fundamentals.", "badge": "", "visual": "marketing" }
+    ],
+    "pagination": { "summary": "Showing 1-6 of 60 courses", "current": "1", "pages": ["1", "2", "3", "10"] }
+  },
+  "learningHistory": {
+    "title": "Learning History",
+    "subtitle": "Review your learning activity and track your progress over time.",
+    "searchPlaceholder": "Search learning history...",
+    "dateRange": "May 1, 2024 — May 31, 2024",
+    "activityLabel": "All Activities",
+    "courseLabel": "All Courses",
+    "exportLabel": "Export Report",
+    "activities": [
+      { "activity": "Lesson Completed — Introduction to Data Analytics", "path": "Data Analytics Fundamentals", "type": "Completed", "date": "May 31, 10:30 AM", "duration": "45m", "progress": 100, "tone": "green" },
+      { "activity": "Lesson Completed — Excel Basics for Data Analysis", "path": "Data Analytics Fundamentals", "type": "Completed", "date": "May 30, 02:15 PM", "duration": "30m", "progress": 100, "tone": "green" },
+      { "activity": "Quiz Completed — Data Analytics Quiz 1", "path": "Data Analytics Fundamentals", "type": "Completed", "date": "May 29, 11:00 AM", "duration": "20m", "progress": 100, "tone": "purple" },
+      { "activity": "Lesson Completed — Data Visualization Basics", "path": "Data Analytics Fundamentals", "type": "Completed", "date": "May 28, 04:45 PM", "duration": "50m", "progress": 100, "tone": "green" },
+      { "activity": "Assessment Completed — Data Analytics Fundamentals", "path": "Data Analytics Fundamentals", "type": "Completed", "date": "May 27, 09:30 AM", "duration": "1h 15m", "progress": 100, "tone": "orange" },
+      { "activity": "Lesson Completed — Cybersecurity Overview", "path": "Cybersecurity Fundamentals", "type": "Completed", "date": "May 25, 01:20 PM", "duration": "40m", "progress": 100, "tone": "green" },
+      { "activity": "Lesson Completed — Threats and Vulnerabilities", "path": "Cybersecurity Fundamentals", "type": "Completed", "date": "May 24, 10:00 AM", "duration": "35m", "progress": 100, "tone": "green" },
+      { "activity": "Resource Downloaded — Cybersecurity Best Practices Guide", "path": "Cybersecurity Fundamentals", "type": "Downloaded", "date": "May 23, 03:10 PM", "duration": "5m", "progress": 100, "tone": "slate" },
+      { "activity": "Learning Path Enrolled — Leadership Development Path", "path": "Leadership Development Path", "type": "Enrolled", "date": "May 22, 11:45 AM", "duration": "--", "progress": 0, "tone": "blue" },
+      { "activity": "Lesson Completed — Leadership Styles", "path": "Leadership Development Path", "type": "Completed", "date": "May 21, 02:30 PM", "duration": "25m", "progress": 10, "tone": "green" }
+    ],
+    "pagination": { "summary": "Showing 1-10 of 45 activities", "current": "1", "pages": ["1", "2", "3", "5"] }
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Track your skills, monitor your progress, and discover areas to improve.",
+    "searchPlaceholder": "Search skills...",
+    "sortLabel": "Sort by: Highest Proficiency",
+    "stats": [
+      { "label": "Total Skills", "value": "24", "note": "+2 this month", "tone": "blue" },
+      { "label": "Proficient", "value": "8", "note": "80% Avg.", "tone": "green" },
+      { "label": "In Progress", "value": "12", "note": "Last week: 10", "tone": "orange" },
+      { "label": "Needs Improvement", "value": "4", "note": "Priority", "tone": "purple" }
+    ],
+    "items": [
+      { "name": "Python Programming", "level": "Advanced", "proficiency": 85, "status": "PROFICIENT", "tone": "green" },
+      { "name": "Data Analysis", "level": "Intermediate", "proficiency": 70, "status": "PROFICIENT", "tone": "green" },
+      { "name": "SQL", "level": "Intermediate", "proficiency": 65, "status": "PROFICIENT", "tone": "green" },
+      { "name": "JavaScript", "level": "Intermediate", "proficiency": 60, "status": "IN PROGRESS", "tone": "orange" },
+      { "name": "Machine Learning", "level": "Beginner", "proficiency": 40, "status": "IN PROGRESS", "tone": "orange" },
+      { "name": "Cybersecurity", "level": "Beginner", "proficiency": 35, "status": "IN PROGRESS", "tone": "orange" },
+      { "name": "AWS Cloud", "level": "Beginner", "proficiency": 25, "status": "NEEDS IMPROVEMENT", "tone": "purple" },
+      { "name": "UI/UX Design", "level": "Beginner", "proficiency": 20, "status": "NEEDS IMPROVEMENT", "tone": "purple" }
+    ],
+    "recommended": [
+      { "label": "Programming", "value": "6/10", "progress": 60 },
+      { "label": "Data Science", "value": "4/6", "progress": 67 },
+      { "label": "Cloud Computing", "value": "2/4", "progress": 50 },
+      { "label": "Cybersecurity", "value": "2/3", "progress": 67 },
+      { "label": "Design", "value": "1/3", "progress": 33 }
+    ],
+    "pagination": { "summary": "Showing 8 of 24 skills", "current": "1", "pages": ["1", "2", "3"] }
+  },
+  "assessments": {
+    "title": "Assessments",
+    "subtitle": "Test your knowledge, track your performance, and identify areas for improvement.",
+    "searchPlaceholder": "Search assessments...",
+    "sortLabel": "Sort by: Most Recent",
+    "stats": [
+      { "label": "Total Assessments", "value": "18", "note": "", "tone": "blue" },
+      { "label": "Completed", "value": "12", "note": "67% of total", "tone": "green" },
+      { "label": "Pending", "value": "4", "note": "22% of total", "tone": "orange" },
+      { "label": "Average Score", "value": "78%", "note": "", "tone": "purple" }
+    ],
+    "items": [
+      { "title": "Data Analytics Fundamentals", "course": "Intro to Data Science", "type": "Quiz", "score": "85%", "progress": 85, "status": "Completed", "date": "May 31, 2024", "tone": "green" },
+      { "title": "Cybersecurity Basics", "course": "Cyber Defense 101", "type": "Assessment", "score": "72%", "progress": 72, "status": "Completed", "date": "May 29, 2024", "tone": "orange" },
+      { "title": "SQL Fundamentals", "course": "Relational Databases", "type": "Quiz", "score": "90%", "progress": 90, "status": "Completed", "date": "May 27, 2024", "tone": "green" },
+      { "title": "Python Programming Basics", "course": "Advanced Python", "type": "Assessment", "score": "65%", "progress": 65, "status": "Completed", "date": "May 25, 2024", "tone": "orange" },
+      { "title": "Database Design Principles", "course": "Database Architecture", "type": "Quiz", "score": "60%", "progress": 60, "status": "Pending", "date": "Jun 2, 2024", "tone": "slate" },
+      { "title": "Machine Learning Concepts", "course": "ML Masterclass", "type": "Assessment", "score": "No score", "progress": 0, "status": "Pending", "date": "Jun 5, 2024", "tone": "slate" }
+    ],
+    "overview": [
+      { "label": "Excellent", "value": "15%", "tone": "green" },
+      { "label": "Good", "value": "60%", "tone": "blue" },
+      { "label": "Average", "value": "20%", "tone": "orange" },
+      { "label": "Below Average", "value": "5%", "tone": "red" }
+    ],
+    "upcoming": [
+      { "title": "Advanced Python Programming", "date": "Jun 3, 2024", "duration": "60 MIN" },
+      { "title": "Data Visualization Skills", "date": "Jun 4, 2024", "duration": "30 MIN" },
+      { "title": "Cloud Computing Basics", "date": "Jun 6, 2024", "duration": "45 MIN" }
+    ],
+    "tip": "Keep taking assessments to track your progress and improve your skills. Focus on areas that need improvement based on your performance summary.",
+    "pagination": { "summary": "Showing 1-6 of 18 assessments", "current": "1", "pages": ["1", "2", "3"] }
+  },
+  "helpSupport": {
+    "title": "Help & Support",
+    "subtitle": "We're here to help you succeed. Find answers or get in touch with our support team.",
+    "searchPlaceholder": "Search for help articles...",
+    "browseLabel": "Browse All Articles",
+    "cards": [
+      { "title": "My Support Tickets", "description": "View your existing support tickets", "tone": "green" },
+      { "title": "FAQs", "description": "Find answers to common questions", "tone": "orange" }
+    ],
+    "articlesTitle": "Popular Help Articles",
+    "articlesLink": "View All Articles",
+    "articles": [
+      { "title": "Getting Started with EduFlow", "description": "New to the platform? Here's everything you need to know to start your learning journey.", "category": "GETTING STARTED", "tone": "blue" },
+      { "title": "How to Enroll in a Course", "description": "Follow these simple steps to enroll in any course from our diverse catalog.", "category": "COURSES", "tone": "violet" },
+      { "title": "Understanding Learning Paths", "description": "Learn how curated paths can help you master specific skills systematically.", "category": "LEARNING PATHS", "tone": "purple" },
+      { "title": "Tracking Your Progress", "description": "Monitor your performance, completed lessons, and assessment results in real-time.", "category": "PROGRESS", "tone": "red" },
+      { "title": "Certificates and Badges", "description": "Discover how to earn, view, and share your official course certifications.", "category": "CERTIFICATES", "tone": "orange" }
+    ]
+  },
+  "supportTickets": {
+    "title": "My Support Tickets",
+    "subtitle": "View and manage your support tickets. We're here to help!",
+    "breadcrumb": "Help & Support > My Support Tickets",
+    "activeTab": "Active Tickets",
+    "sortLabel": "Sort by: Most Recent",
+    "activeSummary": "Showing 1-4 of 4 active tickets",
+    "resolvedSummary": "Showing 1-3 of 3 resolved tickets",
+    "active": [
+      { "title": "Unable to access course content", "description": "The main course module is not opening.", "priority": "High", "id": "#TKT-00124", "date": "May 31, 2024", "status": "Open", "tone": "blue" },
+      { "title": "Payment failed but amount deducted", "description": "Transaction completed but course not enrolled.", "priority": "Medium", "id": "#TKT-00123", "date": "May 30, 2024", "status": "Open", "tone": "orange" },
+      { "title": "Bug in progress tracking", "description": "Finished lessons are not updating correctly.", "priority": "Low", "id": "#TKT-00122", "date": "May 29, 2024", "status": "Open", "tone": "green" },
+      { "title": "Certificate not showing", "description": "Completed course certificate is missing.", "priority": "Medium", "id": "#TKT-00121", "date": "May 28, 2024", "status": "Open", "tone": "orange" }
+    ],
+    "resolved": [
+      { "title": "Unable to reset password", "description": "Reset link is not working.", "priority": "Low", "id": "#TKT-00118", "date": "May 25, 2024", "status": "Resolved", "tone": "slate" },
+      { "title": "Video not playing", "description": "Loading spinner stayed on screen.", "priority": "High", "id": "#TKT-00117", "date": "May 20, 2024", "status": "Resolved", "tone": "slate" },
+      { "title": "Course materials download issue", "description": "PDF assets were unavailable.", "priority": "Medium", "id": "#TKT-00116", "date": "May 18, 2024", "status": "Resolved", "tone": "slate" }
+    ],
+    "raiseCard": {
+      "title": "Raise a Ticket",
+      "description": "Can't find the answer you're looking for? Raise a ticket and our support team will get back to you.",
+      "button": "Raise a New Ticket"
+    },
+    "supportHours": {
+      "title": "Support Hours",
+      "label": "Standard Hours",
+      "hours": "Monday - Friday 9:00 AM - 6:00 PM (EST)",
+      "sla": "Average response: 24 hours"
+    },
+    "modal": {
+      "title": "Create a New Ticket",
+      "subtitle": "Please fill in the details below and our support team will get back to you.",
+      "categories": ["Select a category", "Course Access", "Payments", "Certificates", "Technical Support"],
+      "priorities": ["Select priority", "Low", "Medium", "High"],
+      "subjectPlaceholder": "Enter a short summary of your issue",
+      "descriptionPlaceholder": "Please describe your issue in detail...",
+      "attachmentHelp": "Click to upload or drag and drop",
+      "attachmentTypes": "PNG, JPG, PDF up to 10MB",
+      "cancelLabel": "Cancel",
+      "submitLabel": "Submit Ticket"
+    }
+  },
+  "faqs": {
+    "title": "FAQs",
+    "subtitle": "Find answers to the most common questions about EduFlow.",
+    "breadcrumb": "Help & Support > FAQs",
+    "searchPlaceholder": "Search FAQs...",
+    "topics": ["All Topics", "Getting Started", "Courses & Learning", "Account & Profile", "Certificates", "Payments", "Technical Support"],
+    "countLabel": "20 questions",
+    "items": [
+      { "question": "How do I enroll in a course?", "answer": "To enroll in a course, navigate to the Course Catalog and select the course you're interested in. Click the Enroll Now button on the course details page. If the course is paid, you will be prompted to complete the payment process. Once enrolled, the course will appear in your My Learning dashboard.", "open": true },
+      { "question": "How do I reset my password?", "answer": "Use the password reset option from your account settings or login page and follow the email instructions.", "open": false },
+      { "question": "Can I access courses on my mobile device?", "answer": "Yes. EduFlow is responsive and supports course access from modern mobile browsers.", "open": false },
+      { "question": "How do I track my learning progress?", "answer": "Progress is visible in My Learning, Learning History, and individual course progress panels.", "open": false },
+      { "question": "What certificates will I receive?", "answer": "You receive completion certificates for eligible courses and learning paths.", "open": false },
+      { "question": "How do I download my certificate?", "answer": "Open My Certificates and choose Download PDF next to the certificate you need.", "open": false },
+      { "question": "Can I get a refund for my purchase?", "answer": "Refund eligibility depends on course policy and usage. Contact support for review.", "open": false },
+      { "question": "How do I contact support?", "answer": "Open Help & Support and raise a ticket with the details of your issue.", "open": false },
+      { "question": "What browsers are supported?", "answer": "EduFlow supports current versions of Chrome, Edge, Firefox, and Safari.", "open": false }
+    ],
+    "popularTitle": "Popular Articles",
+    "popularLink": "View All Articles",
+    "popular": ["Getting Started with EduFlow", "How to Enroll in a Course", "Understanding Learning Paths", "Tracking Your Progress", "Certificates and Badges"],
+    "pagination": { "current": "1", "pages": ["1", "2", "3"] }
+  },
+  "announcements": {
+    "title": "Announcements",
+    "subtitle": "Manage internal communications and company-wide updates.",
+    "searchPlaceholder": "Search announcements...",
+    "filterSearchPlaceholder": "Search by title...",
+    "summary": "Showing 1 to 5 of 24 announcements",
+    "stats": [
+      { "id": "all", "label": "Total", "value": "24", "tone": "blue" },
+      { "id": "active", "label": "Active", "value": "12", "tone": "green" },
+      { "id": "scheduled", "label": "Scheduled", "value": "3", "tone": "amber" },
+      { "id": "expired", "label": "Expired", "value": "7", "tone": "red" }
+    ],
+    "tabs": ["All Announcements", "Active", "Scheduled", "Expired", "Drafts"],
+    "items": [
+      {
+        "title": "Upcoming Labor Day Holiday Notice",
+        "status": "ACTIVE",
+        "tag": "POLICY UPDATE",
+        "body": "Dear Team, please be informed that the office will be closed on Monday, September 7th in observance of Labor Day. Normal operations will resume on Tuesday.",
+        "signoff": "Thank you! - HR Team",
+        "fileName": "Labor_Day_Notice_2026.pdf",
+        "fileMeta": "245 KB",
+        "metaDate": "Aug 28, 2026",
+        "metaTime": "10:30 AM",
+        "author": "HR Department",
+        "views": "184 Views",
+        "featured": true
+      },
+      {
+        "title": "Quarterly Town Hall: Q3 Vision & Strategy",
+        "status": "SCHEDULED",
+        "tag": "EVENT",
+        "body": "Scheduled: Sept 1, 2026",
+        "metaDate": "Scheduled: Sept 1, 2026",
+        "author": "Alex Carter",
+        "views": "0",
+        "tone": "event"
+      },
+      {
+        "title": "New Security Protocol for Remote Access",
+        "status": "ACTIVE",
+        "tag": "IT ALERT",
+        "body": "Security changes for remote access are now in effect for all employees.",
+        "metaDate": "Aug 24, 2026",
+        "author": "IT Support",
+        "views": "245",
+        "tone": "it-alert"
+      }
+    ],
+    "activity": [
+      { "title": "Labor Day notice published", "meta": "2 hours ago - Alex Carter", "tone": "blue" },
+      { "title": "Q3 Town Hall scheduled", "meta": "5 hours ago - Events Team", "tone": "amber" },
+      { "title": "Safety guide draft updated", "meta": "Yesterday - IT Support", "tone": "slate" }
+    ],
+    "topPerformers": [
+      { "label": "Annual Bonus", "value": "1,245" },
+      { "label": "New Health Insurance Policy", "value": "892" },
+      { "label": "Office Move Roadmap", "value": "640" }
+    ],
+    "pagination": ["1", "2", "3", "...", "5"]
+    ,
+    "pages": {
+      "active": {
+        "title": "Announcements",
+        "subtitle": "Manage internal communications and company-wide updates.",
+        "searchPlaceholder": "Search active announcements...",
+        "summary": "Showing 1 to 5 of 12 active announcements",
+        "items": [
+          {
+            "title": "Upcoming Labor Day Holiday Notice",
+            "status": "ACTIVE",
+            "tag": "POLICY UPDATE",
+            "emphasis": "IMPORTANT",
+            "body": "Dear Team, please be informed that our office will remain closed on Monday, September 7th, 2026, in observance of Labor Day. Regular operations will resume on Tuesday, September 8th. We hope everyone takes this time to rest and recharge with family and friends.",
+            "signoff": "Thank you! - HR Team",
+            "fileName": "Labor_Day_Notice_2026.pdf",
+            "fileMeta": "245 KB",
+            "metaDate": "May 25, 2026 - 09:30 AM",
+            "author": "Alex Carter",
+            "views": "184",
+            "reach": "Reach: 1,248 / 1,600 employees",
+            "featured": true
+          },
+          {
+            "title": "New Project Management Tool Rollout",
+            "status": "ACTIVE",
+            "tag": "TECHNOLOGY",
+            "body": "We are excited to announce the transition to Atlas Flow starting next Monday. Team leads will receive migration details and training materials.",
+            "metaDate": "May 22, 2026 - 11:15 AM",
+            "author": "David Wilson",
+            "views": "92"
+          }
+        ],
+        "insights": [
+          { "label": "Active Announcements", "value": "12" },
+          { "label": "Active Since", "value": "3 Apr 2026" },
+          { "label": "Total Reach", "value": "4,852" }
+        ],
+        "recent": [
+          { "title": "New Payroll Policy Update", "meta": "2 hours ago" },
+          { "title": "Health Insurance Renewal", "meta": "5 hours ago" },
+          { "title": "Summer Performance Awards", "meta": "Yesterday" }
+        ]
+      },
+      "scheduled": {
+        "title": "Scheduled Announcements",
+        "searchPlaceholder": "Search scheduled announcements...",
+        "summary": "Showing 1 to 3 of 3 scheduled announcements",
+        "timeline": [
+          { "label": "Today", "value": "1" },
+          { "label": "Tomorrow", "value": "0" },
+          { "label": "This Week", "value": "1" },
+          { "label": "Next Week", "value": "2" }
+        ],
+        "items": [
+          {
+            "title": "System Maintenance Notice",
+            "status": "SCHEDULED",
+            "tag": "IT Infrastructure",
+            "body": "Please be advised that scheduled system maintenance will occur this weekend. During this time, the primary HR portal and payroll systems will be temporarily unavailable.",
+            "signoff": "Thank you! - IT Team",
+            "fileName": "Maintenance_Details_2026.pdf",
+            "fileMeta": "320 KB",
+            "metaDate": "2 May 2026, 02:00 AM",
+            "publishIn": "Publishes in 3 days",
+            "author": "David Lee",
+            "views": "0",
+            "featured": true
+          },
+          { "title": "Q2 Townhall Reminder", "status": "SCHEDULED", "tag": "Company Wide", "metaDate": "5 May 2026, 09:00 AM", "publishIn": "Publishes in 6 days", "author": "Sarah Jenkins", "views": "0" },
+          { "title": "New Health Benefits Enrollment", "status": "SCHEDULED", "tag": "HR Updates", "metaDate": "10 May 2026, 08:00 AM", "publishIn": "Publishes in 11 days", "author": "Alex Carter", "views": "0" }
+        ],
+        "insights": [
+          { "label": "Total Scheduled", "value": "3" },
+          { "label": "Next Publish", "value": "2 May 2026" },
+          { "label": "Est. Reach", "value": "--" },
+          { "label": "Est. Engagement", "value": "--" }
+        ]
+      },
+      "expired": {
+        "title": "Announcements Dashboard",
+        "subtitle": "Manage and review all past communications and updates.",
+        "searchPlaceholder": "Search expired announcements...",
+        "summary": "Showing 1 to 5 of 7 expired announcements",
+        "summaryCards": [
+          { "label": "Expired Announcements", "value": "7", "note": "Total expired", "icon": "explorer" },
+          { "label": "Avg. Visibility", "value": "86%", "note": "Before expiration", "icon": "visibility" },
+          { "label": "Expired This Month", "value": "2", "note": "Announcements", "icon": "calendar" }
+        ],
+        "items": [
+          {
+            "title": "Office Closed on Labor Day",
+            "status": "EXPIRED",
+            "tag": "GENERAL",
+            "expiry": "Expired on 1 May 2026",
+            "body": "The main corporate office was closed during the Labor Day weekend.",
+            "details": "Please be informed that the main office remained closed on Monday, May 1, 2026, in observance of Labor Day. All regular operations resumed on Tuesday, May 2.",
+            "signoff": "We thank everyone for their understanding and hope you had a restful holiday. - HR Team",
+            "fileName": "Labor_Day_Notice_2026.pdf",
+            "fileMeta": "245 KB",
+            "metaDate": "25 Apr 2026",
+            "author": "HR Manager",
+            "views": "184",
+            "featured": true
+          },
+          { "title": "Q2 Townhall Meeting", "status": "EXPIRED", "tag": "EVENT", "expiry": "Expired on 10 May 2026", "body": "The quarterly townhall meeting discussed our progress and future vision.", "metaDate": "1 May 2026", "author": "IT Team", "views": "0" }
+        ],
+        "insights": [
+          { "label": "Total Expired", "value": "7" },
+          { "label": "Expired This Month", "value": "2" },
+          { "label": "Avg. Visibility", "value": "86%" },
+          { "label": "Most Viewed Expired", "value": "Office Closed on Labor Day" }
+        ],
+        "recent": [
+          { "title": "Office Closed on Labor Day", "meta": "1 May" },
+          { "title": "Q2 Townhall Meeting", "meta": "10 May" },
+          { "title": "Updated Leave Policy", "meta": "27 Apr" }
+        ]
+      },
+      "create": {
+        "title": "Create Announcement",
+        "breadcrumb": "Announcements > Create Announcement",
+        "audience": ["All Employees", "Specific Teams", "Specific Locations", "Specific Employees", "Custom Audience"],
+        "visibility": ["Show in Announcement Center", "Show as Pop-up on Login", "Pin to Top of Feed"],
+        "channels": ["Web Portal Notification", "Mobile App Push", "Email Notification"],
+        "settings": ["Allow Comments", "Send Read Receipts", "Allow Sharing"]
+      }
+    }
+  }
+}

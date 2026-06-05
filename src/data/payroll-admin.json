@@ -1,0 +1,130 @@
+{
+  "payrollAdmin": {
+    "payrollCycle": {
+      "currentMonth": "May 2024",
+      "status": "In Progress",
+      "employeesProcessed": 380,
+      "totalEmployees": 450,
+      "progressPercentage": 84,
+      "estimatedCompletion": "May 30, 2024"
+    },
+    "alerts": [
+      {
+        "id": "ALT-001",
+        "type": "error",
+        "title": "Salary spike detected",
+        "message": "2 employees have unusual salary variations requiring review",
+        "count": 2,
+        "severity": "high",
+        "status": "Open"
+      },
+      {
+        "id": "ALT-002",
+        "type": "warning",
+        "title": "Missing bank details",
+        "message": "3 employees with incomplete banking information",
+        "count": 3,
+        "severity": "medium",
+        "status": "Open"
+      },
+      {
+        "id": "ALT-003",
+        "type": "warning",
+        "title": "Timesheet not submitted",
+        "message": "5 employees pending timesheet submission",
+        "count": 5,
+        "severity": "medium",
+        "status": "Open"
+      },
+      {
+        "id": "ALT-004",
+        "type": "info",
+        "title": "New joinees pending setup",
+        "message": "4 new employees awaiting payroll setup",
+        "count": 4,
+        "severity": "low",
+        "status": "Open"
+      }
+    ],
+    "payrollMetrics": [
+      {
+        "label": "Gross Payroll",
+        "value": "₹2.45 Cr",
+        "change": "+6.2%",
+        "period": "vs last month",
+        "icon": "users"
+      },
+      {
+        "label": "Net Disbursal",
+        "value": "₹1.98 Cr",
+        "change": "+5.4%",
+        "period": "vs last month",
+        "icon": "success"
+      },
+      {
+        "label": "Total Deductions",
+        "value": "₹47 L",
+        "change": "-3.1%",
+        "period": "vs last month",
+        "icon": "clock"
+      },
+      {
+        "label": "Pending Actions",
+        "value": "12",
+        "change": "+3",
+        "period": "from last cycle",
+        "icon": "flag"
+      }
+    ]
+  },
+  "recentPayruns": [
+    {
+      "month": "May 2024",
+      "employeeCount": 380,
+      "status": "In Progress",
+      "processDate": "-",
+      "grossPayroll": 2450000,
+      "netDisbursal": 1980000,
+      "progressPercentage": 84
+    },
+    {
+      "month": "Apr 2024",
+      "employeeCount": 375,
+      "status": "Completed",
+      "processDate": "Apr 28, 2024",
+      "grossPayroll": 2310000,
+      "netDisbursal": 1880000,
+      "progressPercentage": 100
+    },
+    {
+      "month": "Mar 2024",
+      "employeeCount": 372,
+      "status": "Completed",
+      "processDate": "Mar 29, 2024",
+      "grossPayroll": 2290000,
+      "netDisbursal": 1850000,
+      "progressPercentage": 100
+    }
+  ],
+  "flaggedEmployees": [
+    {
+      "employeeId": "#EMP-2045",
+      "name": "Vikram Singh",
+      "issue": "Salary spike detected",
+      "currentSalary": 125000,
+      "expectedSalary": 85000,
+      "variance": "+47%",
+      "flaggedDate": "May 23, 2024",
+      "status": "Pending Review"
+    },
+    {
+      "employeeId": "#EMP-1523",
+      "name": "Neha Patel",
+      "issue": "Missing bank details",
+      "currentStatus": "Incomplete",
+      "action": "Update banking information",
+      "flaggedDate": "May 22, 2024",
+      "status": "Pending Update"
+    }
+  ]
+}

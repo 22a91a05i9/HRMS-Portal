@@ -1,0 +1,84 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "notifications": {
+    "emailNotifications": {
+      "payslipRelease": true,
+      "leaveApproval": true,
+      "attendanceReminder": true,
+      "policyUpdates": true,
+      "systemMaintenance": false
+    },
+    "smsNotifications": {
+      "payslipRelease": false,
+      "leaveApproval": true,
+      "attendanceReminder": false
+    },
+    "inAppNotifications": {
+      "enabled": true
+    }
+  },
+  "security": {
+    "passwordLastChanged": "Mar 15, 2024",
+    "twoFactorAuthentication": {
+      "status": "Enabled",
+      "method": "Email OTP",
+      "enabledDate": "Feb 10, 2024"
+    },
+    "loginActivity": [
+      {
+        "date": "May 24, 2024",
+        "time": "09:30 AM",
+        "device": "Chrome on Windows",
+        "ipAddress": "192.168.x.x"
+      },
+      {
+        "date": "May 24, 2024",
+        "time": "08:00 AM",
+        "device": "Chrome on Windows",
+        "ipAddress": "192.168.x.x"
+      }
+    ]
+  },
+  "help": {
+    "frequentlyAskedQuestions": [
+      {
+        "question": "How do I download my payslip?",
+        "answer": "Go to Employee Payroll Portal > Payslips > Select Month > Click Download"
+      },
+      {
+        "question": "How do I apply for leave?",
+        "answer": "Go to Employee Leave > Click Apply Leave > Select Leave Type & Dates > Submit"
+      },
+      {
+        "question": "How do I update my personal information?",
+        "answer": "Go to Personal Info > Click Edit > Update Details > Click Save"
+      },
+      {
+        "question": "How do I claim reimbursement?",
+        "answer": "Go to Reimbursements > Click Claim > Select Category > Upload Receipt > Submit"
+      }
+    ],
+    "supportContact": {
+      "email": "hr-support@company.com",
+      "phone": "+91 80-XXXX-XXXX",
+      "hours": "9:00 AM - 6:00 PM, Monday to Friday"
+    },
+    "documentationLinks": [
+      {
+        "title": "Employee Handbook",
+        "url": "/documents/handbook"
+      },
+      {
+        "title": "Policies & Procedures",
+        "url": "/documents/policies"
+      },
+      {
+        "title": "Code of Conduct",
+        "url": "/documents/code-of-conduct"
+      }
+    ]
+  }
+}

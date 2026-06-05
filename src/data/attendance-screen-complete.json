@@ -1,0 +1,640 @@
+{
+  "screenName": "Employee Attendance",
+  "screenId": "employee-attendance",
+  "version": "1.0",
+  "layout": "attendance-figma-page",
+  "theme": {
+    "colors": {
+      "primary": "#2f65f5",
+      "success": "#24b26b",
+      "warning": "#f59e0b",
+      "danger": "#ef4444",
+      "info": "#3b82f6",
+      "neutral": "#6b7280",
+      "light": "#f3f4f6",
+      "dark": "#1f2937"
+    },
+    "statusColors": {
+      "present": "#10b981",
+      "late": "#f59e0b",
+      "absent": "#ef4444",
+      "leave": "#8b5cf6",
+      "wfh": "#f97316",
+      "pending": "#3b82f6"
+    }
+  },
+  "header": {
+    "title": "Attendance",
+    "subtitle": "Track your daily attendance and working hours",
+    "periodLabel": "May 01 - May 31, 2026",
+    "monthLabel": "May 2026",
+    "viewSwitches": ["Today", "Month", "List"],
+    "activeView": "Month",
+    "actions": {
+      "dateRange": {
+        "label": "May 01 - May 31, 2026",
+        "type": "date-range",
+        "icon": "calendar",
+        "accessible": true
+      },
+      "notifications": {
+        "type": "button",
+        "icon": "bell",
+        "count": 0,
+        "ariaLabel": "Notifications"
+      },
+      "profile": {
+        "type": "button",
+        "icon": "user-circle",
+        "ariaLabel": "Profile"
+      }
+    }
+  },
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "avatar": "S",
+    "email": "sanjana@company.com",
+    "department": "Analytics",
+    "reportingManager": "John Smith"
+  },
+  "todayStatus": {
+    "label": "TODAY'S STATUS",
+    "status": "Present",
+    "statusTone": "present",
+    "details": {
+      "loginTime": "09:02 AM",
+      "logoutTime": "06:15 PM",
+      "totalHours": "9h 13m",
+      "statusLabel": "On Time"
+    },
+    "actions": {
+      "markAttendance": {
+        "label": "Mark Attendance",
+        "type": "primary",
+        "onClick": "mark-attendance"
+      }
+    }
+  },
+  "summaryCards": [
+    {
+      "id": "total-days",
+      "label": "Total Working Days",
+      "summaryKey": "totalDays",
+      "value": 22,
+      "tone": "blue",
+      "icon": "calendar-check",
+      "iconColor": "#3b82f6",
+      "backgroundColor": "#eff6ff"
+    },
+    {
+      "id": "present-days",
+      "label": "Present Days",
+      "summaryKey": "present",
+      "value": 18,
+      "tone": "green",
+      "icon": "check-circle",
+      "iconColor": "#10b981",
+      "backgroundColor": "#f0fdf4"
+    },
+    {
+      "id": "leave-days",
+      "label": "Leave Days",
+      "summaryKey": "leave",
+      "value": 2,
+      "tone": "violet",
+      "icon": "calendar-x",
+      "iconColor": "#8b5cf6",
+      "backgroundColor": "#faf5ff"
+    },
+    {
+      "id": "wfh-days",
+      "label": "WFH Days",
+      "summaryKey": "wfhDays",
+      "value": 3,
+      "tone": "amber",
+      "icon": "laptop",
+      "iconColor": "#f59e0b",
+      "backgroundColor": "#fffbeb"
+    }
+  ],
+  "calendar": {
+    "type": "month",
+    "month": "May",
+    "year": 2026,
+    "weekdays": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+    "controls": {
+      "previous": {
+        "label": "Previous month",
+        "ariaLabel": "Previous month"
+      },
+      "next": {
+        "label": "Next month",
+        "ariaLabel": "Next month"
+      }
+    },
+    "days": [
+      { "day": null, "status": "blank", "disabled": true },
+      { "day": null, "status": "blank", "disabled": true },
+      { "day": null, "status": "blank", "disabled": true },
+      {
+        "day": 1,
+        "date": "May 1, 2026",
+        "dayName": "Wednesday",
+        "status": "present",
+        "login": "09:02 AM",
+        "logout": "06:08 PM",
+        "totalHours": "9h 06m",
+        "statusLabel": "On Time",
+        "remarks": "Completed regular tasks and checked out on time.",
+        "indicator": true
+      },
+      {
+        "day": 2,
+        "date": "May 2, 2026",
+        "dayName": "Thursday",
+        "status": "present",
+        "login": "09:04 AM",
+        "logout": "06:11 PM",
+        "totalHours": "9h 07m",
+        "statusLabel": "On Time",
+        "remarks": "Worked from office and joined sprint review.",
+        "indicator": true
+      },
+      {
+        "day": 3,
+        "date": "May 3, 2026",
+        "dayName": "Friday",
+        "status": "late",
+        "login": "09:24 AM",
+        "logout": "06:09 PM",
+        "totalHours": "8h 45m",
+        "statusLabel": "Late",
+        "remarks": "Late check-in because of commute delay.",
+        "indicator": true
+      },
+      { "day": 4, "status": "muted", "disabled": true },
+      { "day": 5, "status": "muted", "disabled": true },
+      {
+        "day": 6,
+        "date": "May 6, 2026",
+        "dayName": "Monday",
+        "status": "present",
+        "login": "08:58 AM",
+        "logout": "06:03 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Started early and wrapped up the review tasks.",
+        "indicator": true
+      },
+      {
+        "day": 7,
+        "date": "May 7, 2026",
+        "dayName": "Tuesday",
+        "status": "present",
+        "login": "09:00 AM",
+        "logout": "06:02 PM",
+        "totalHours": "9h 02m",
+        "statusLabel": "On Time",
+        "remarks": "Normal working day from office.",
+        "indicator": true
+      },
+      {
+        "day": 8,
+        "date": "May 8, 2026",
+        "dayName": "Wednesday",
+        "status": "absent",
+        "login": "--",
+        "logout": "--",
+        "totalHours": "0h 00m",
+        "statusLabel": "Absent",
+        "remarks": "No attendance marked for the day.",
+        "indicator": true
+      },
+      {
+        "day": 9,
+        "date": "May 9, 2026",
+        "dayName": "Thursday",
+        "status": "leave",
+        "login": "--",
+        "logout": "--",
+        "totalHours": "0h 00m",
+        "statusLabel": "Leave",
+        "remarks": "Approved casual leave.",
+        "indicator": true
+      },
+      {
+        "day": 10,
+        "date": "May 10, 2026",
+        "dayName": "Friday",
+        "status": "leave",
+        "login": "--",
+        "logout": "--",
+        "totalHours": "0h 00m",
+        "statusLabel": "Leave",
+        "remarks": "Approved casual leave.",
+        "indicator": true
+      },
+      { "day": 11, "status": "muted", "disabled": true },
+      { "day": 12, "status": "muted", "disabled": true },
+      {
+        "day": 13,
+        "date": "May 13, 2026",
+        "dayName": "Monday",
+        "status": "present",
+        "login": "08:55 AM",
+        "logout": "06:00 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Regular working day with no exceptions.",
+        "indicator": true
+      },
+      {
+        "day": 14,
+        "date": "May 14, 2026",
+        "dayName": "Tuesday",
+        "status": "late",
+        "login": "09:15 AM",
+        "logout": "06:30 PM",
+        "totalHours": "9h 15m",
+        "statusLabel": "Late In",
+        "remarks": "Traffic delay caused a late check-in.",
+        "indicator": true
+      },
+      {
+        "day": 15,
+        "date": "May 15, 2026",
+        "dayName": "Wednesday",
+        "status": "present",
+        "login": "09:00 AM",
+        "logout": "06:05 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Regular working day. Completed Q3 review tasks.",
+        "indicator": true
+      },
+      {
+        "day": 16,
+        "date": "May 16, 2026",
+        "dayName": "Thursday",
+        "status": "present",
+        "login": "09:08 AM",
+        "logout": "06:03 PM",
+        "totalHours": "8h 55m",
+        "statusLabel": "Present",
+        "remarks": "Worked from office and completed sprint updates.",
+        "indicator": true
+      },
+      {
+        "day": 17,
+        "date": "May 17, 2026",
+        "dayName": "Friday",
+        "status": "present",
+        "login": "09:01 AM",
+        "logout": "06:06 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Normal office day and weekly report submitted.",
+        "indicator": true
+      },
+      { "day": 18, "status": "muted", "disabled": true },
+      { "day": 19, "status": "muted", "disabled": true },
+      {
+        "day": 20,
+        "date": "May 20, 2026",
+        "dayName": "Monday",
+        "status": "present",
+        "login": "09:10 AM",
+        "logout": "06:15 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Worked from office and closed priority issues.",
+        "indicator": true
+      },
+      {
+        "day": 21,
+        "date": "May 21, 2026",
+        "dayName": "Tuesday",
+        "status": "leave",
+        "login": "--",
+        "logout": "--",
+        "totalHours": "0h 00m",
+        "statusLabel": "Leave",
+        "remarks": "Approved leave request.",
+        "indicator": true
+      },
+      {
+        "day": 22,
+        "date": "May 22, 2026",
+        "dayName": "Wednesday",
+        "status": "selected-present",
+        "isSelected": true,
+        "login": "09:30 AM",
+        "logout": "06:45 PM",
+        "totalHours": "9h 15m",
+        "statusLabel": "WFH",
+        "remarks": "Worked from home and handled client calls.",
+        "indicator": true
+      },
+      {
+        "day": 23,
+        "date": "May 23, 2026",
+        "dayName": "Thursday",
+        "status": "present",
+        "login": "09:00 AM",
+        "logout": "06:00 PM",
+        "totalHours": "9h 00m",
+        "statusLabel": "On Time",
+        "remarks": "Regular office day.",
+        "indicator": true
+      },
+      {
+        "day": 24,
+        "date": "May 24, 2026",
+        "dayName": "Friday",
+        "status": "present",
+        "login": "09:15 AM",
+        "logout": "06:30 PM",
+        "totalHours": "9h 15m",
+        "statusLabel": "Late In",
+        "remarks": "Reached late because of traffic.",
+        "indicator": true
+      },
+      { "day": 25, "status": "muted", "disabled": true },
+      { "day": 26, "status": "muted", "disabled": true },
+      {
+        "day": 27,
+        "date": "May 27, 2026",
+        "dayName": "Monday",
+        "status": "present",
+        "login": "09:02 AM",
+        "logout": "06:04 PM",
+        "totalHours": "9h 02m",
+        "statusLabel": "On Time",
+        "remarks": "Started the week with backlog review.",
+        "indicator": true
+      },
+      {
+        "day": 28,
+        "date": "May 28, 2026",
+        "dayName": "Tuesday",
+        "status": "present",
+        "login": "08:59 AM",
+        "logout": "06:01 PM",
+        "totalHours": "9h 02m",
+        "statusLabel": "On Time",
+        "remarks": "Normal office day.",
+        "indicator": true
+      },
+      {
+        "day": 29,
+        "date": "May 29, 2026",
+        "dayName": "Wednesday",
+        "status": "present",
+        "login": "09:05 AM",
+        "logout": "06:12 PM",
+        "totalHours": "9h 07m",
+        "statusLabel": "On Time",
+        "remarks": "Completed handoff and status updates.",
+        "indicator": true
+      },
+      {
+        "day": 30,
+        "date": "May 30, 2026",
+        "dayName": "Thursday",
+        "status": "present",
+        "login": "09:06 AM",
+        "logout": "06:10 PM",
+        "totalHours": "9h 04m",
+        "statusLabel": "On Time",
+        "remarks": "Worked from office.",
+        "indicator": true
+      },
+      {
+        "day": 31,
+        "date": "May 31, 2026",
+        "dayName": "Friday",
+        "status": "present",
+        "login": "09:03 AM",
+        "logout": "06:08 PM",
+        "totalHours": "9h 05m",
+        "statusLabel": "On Time",
+        "remarks": "Closed all pending tasks for the month.",
+        "indicator": true
+      },
+      { "day": null, "status": "blank", "disabled": true },
+      { "day": null, "status": "blank", "disabled": true }
+    ]
+  },
+  "dayDetailsPanel": {
+    "label": "DAY DETAILS",
+    "selectedDay": {
+      "dayName": "Wednesday",
+      "fullDate": "May 22, 2026"
+    },
+    "fields": [
+      {
+        "label": "Login",
+        "key": "login",
+        "value": "09:30 AM",
+        "icon": "login",
+        "type": "time"
+      },
+      {
+        "label": "Logout",
+        "key": "logout",
+        "value": "06:45 PM",
+        "icon": "logout",
+        "type": "time"
+      },
+      {
+        "label": "Total Hours",
+        "key": "totalHours",
+        "value": "9h 15m",
+        "icon": "clock",
+        "type": "duration"
+      },
+      {
+        "label": "Status",
+        "key": "statusLabel",
+        "value": "WFH",
+        "icon": "check-circle",
+        "type": "badge",
+        "tone": "success"
+      },
+      {
+        "label": "Remarks",
+        "key": "remarks",
+        "value": "Worked from home and handled client calls.",
+        "icon": "note",
+        "type": "text"
+      }
+    ]
+  },
+  "attendanceLog": {
+    "title": "Attendance Log",
+    "columns": [
+      "Date",
+      "Login Time",
+      "Logout Time",
+      "Total Hours",
+      "Status",
+      "Remarks",
+      "Action"
+    ],
+    "actions": [
+      {
+        "label": "Filter",
+        "icon": "filter",
+        "type": "button"
+      },
+      {
+        "label": "Export",
+        "icon": "download",
+        "type": "button"
+      }
+    ],
+    "rows": [
+      {
+        "date": "May 22, 2026",
+        "day": "Wednesday",
+        "checkIn": "09:30 AM",
+        "checkOut": "06:45 PM",
+        "duration": "9h 15m",
+        "status": "WFH",
+        "statusTone": "wfh",
+        "remarks": "Worked from home and handled client calls.",
+        "location": "Home",
+        "actions": {
+          "more": {
+            "icon": "ellipsis-vertical",
+            "ariaLabel": "More actions"
+          }
+        }
+      },
+      {
+        "date": "May 21, 2026",
+        "day": "Tuesday",
+        "checkIn": "--",
+        "checkOut": "--",
+        "duration": "0h 00m",
+        "status": "Leave",
+        "statusTone": "leave",
+        "remarks": "Approved leave request.",
+        "location": "-",
+        "actions": {
+          "more": {
+            "icon": "ellipsis-vertical",
+            "ariaLabel": "More actions"
+          }
+        }
+      },
+      {
+        "date": "May 20, 2026",
+        "day": "Monday",
+        "checkIn": "09:10 AM",
+        "checkOut": "06:15 PM",
+        "duration": "9h 05m",
+        "status": "On Time",
+        "statusTone": "on-time",
+        "remarks": "Worked from office and closed priority issues.",
+        "location": "Office",
+        "actions": {
+          "more": {
+            "icon": "ellipsis-vertical",
+            "ariaLabel": "More actions"
+          }
+        }
+      }
+    ]
+  },
+  "summary": {
+    "totalDays": 22,
+    "present": 18,
+    "absent": 1,
+    "leave": 2,
+    "attendancePercentage": 91,
+    "lateArrivals": 3,
+    "wfhDays": 3
+  },
+  "statistics": {
+    "averageHoursPerDay": "9h 05m",
+    "totalHoursWorked": "200h 30m",
+    "attendanceRate": "91%",
+    "lateArrivalRate": "13.6%",
+    "earlyDepartureCount": 2,
+    "workFromHomeCount": 3
+  },
+  "metadata": {
+    "createdAt": "2026-05-22T00:00:00Z",
+    "updatedAt": "2026-05-22T17:30:00Z",
+    "dataSource": "employee-attendance-management-system",
+    "apiEndpoint": "/api/v1/employee/attendance",
+    "refreshInterval": 3600000,
+    "cacheKey": "attendance_may_2026_sanjana"
+  },
+  "ui": {
+    "responsive": {
+      "mobile": {
+        "breakpoint": 640,
+        "layout": "stacked",
+        "calendarView": "list",
+        "showDayDetails": false
+      },
+      "tablet": {
+        "breakpoint": 1024,
+        "layout": "two-column",
+        "calendarView": "grid",
+        "showDayDetails": true
+      },
+      "desktop": {
+        "breakpoint": 1280,
+        "layout": "three-column",
+        "calendarView": "grid",
+        "showDayDetails": true
+      }
+    },
+    "accessibility": {
+      "ariaLabel": "Employee Attendance Dashboard",
+      "role": "main",
+      "keyboardNavigation": true,
+      "screenReaderSupport": true,
+      "contrastRatio": "4.5:1",
+      "focusIndicator": true
+    }
+  },
+  "permissions": {
+    "canMarkAttendance": true,
+    "canEditHistory": false,
+    "canExportData": true,
+    "canViewOthersAttendance": false,
+    "canModifySettings": false
+  },
+  "features": {
+    "markAttendance": {
+      "enabled": true,
+      "requiresLocation": false,
+      "requiresPhoto": false,
+      "allowsLateMarking": true
+    },
+    "attendance Export": {
+      "enabled": true,
+      "formats": ["PDF", "CSV", "Excel"],
+      "includeRemarks": true
+    },
+    "attendanceFilter": {
+      "enabled": true,
+      "filterOptions": ["status", "date-range", "location"]
+    },
+    "notifications": {
+      "enabled": true,
+      "lateArrivalAlert": true,
+      "absenceAlert": true,
+      "checkoutReminder": true
+    }
+  }
+}
+
+
+
+

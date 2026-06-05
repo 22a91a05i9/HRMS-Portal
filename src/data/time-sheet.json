@@ -1,0 +1,126 @@
+{
+  "header": {
+    "title": "Leave Management",
+    "subtitle": "Manage your leaves, tasks and overtime for the week",
+    "tabs": [
+      { "label": "Week View", "view": "employee-leave" },
+      { "label": "Time Sheet", "view": "employee-time-sheet", "active": true }
+    ],
+    "rangeLabel": "May 12 - May 18, 2024"
+  },
+  "entryCard": {
+    "title": "Add Time Sheet Entry",
+    "subtitle": "Log your work hours for the selected period",
+    "buttonLabel": "+ Add Entry",
+    "submitLabel": "Save Entry",
+    "fields": [
+      { "label": "Date", "name": "date", "type": "date", "value": "2024-05-15" },
+      {
+        "label": "Project / Task",
+        "name": "task",
+        "type": "select",
+        "value": "Select Task",
+        "options": ["Select Task", "Design Review", "Sprint Planning", "Client Updates", "Bug Fixing"]
+      },
+      {
+        "label": "Hours",
+        "name": "hours",
+        "type": "select",
+        "value": "0h 00m",
+        "options": ["0h 00m", "2h 00m", "4h 30m", "6h 00m", "8h 00m"]
+      },
+      {
+        "label": "Type",
+        "name": "type",
+        "type": "select",
+        "value": "Billable",
+        "options": ["Billable", "Internal", "Overtime", "Training"]
+      }
+    ],
+    "description": {
+      "label": "Description",
+      "placeholder": "What did you work on?",
+      "maxLength": 200
+    }
+  },
+  "activityCard": {
+    "title": "Recent Activity",
+    "items": [
+      { "label": "Last Submission", "value": "May 15, 2024" },
+      { "label": "Period", "value": "May 1 - May 15, 2024" },
+      { "label": "Status", "value": "Submitted & Approved", "tone": "success" }
+    ],
+    "linkLabel": "View Details"
+  },
+  "submissionSchedule": {
+    "title": "Submission Schedule",
+    "description": "Time sheets are submitted twice monthly. Please adhere to the schedule below:",
+    "items": [
+      {
+        "step": "1",
+        "title": "1st - 15th of month",
+        "note": "Submit by 15th at 11:59 PM"
+      },
+      {
+        "step": "2",
+        "title": "16th - End of month",
+        "note": "Submit by 25th at 11:59 PM"
+      }
+    ],
+    "footnote": "Late submissions may require manager approval."
+  },
+  "upcomingLeaves": {
+    "title": "Upcoming Leaves",
+    "actionLabel": "View All",
+    "items": [
+      {
+        "title": "Casual Leave",
+        "status": "Approved",
+        "statusTone": "success",
+        "badge": "CL",
+        "dateRange": "May 15 - May 16, 2024",
+        "duration": "2 Days"
+      }
+    ],
+    "emptyLabel": "No more upcoming leaves scheduled"
+  },
+  "history": {
+    "title": "Time Sheet History",
+    "subtitle": "(Last 3 Months Only)",
+    "actionLabel": "Export",
+    "columns": ["Period", "Submitted On", "Total Hours", "Status", "Action"],
+    "rows": [
+      {
+        "period": "May 16 - 31, 2024",
+        "days": "16 days",
+        "submittedOn": "May 25, 2024",
+        "hours": "72h 00m",
+        "status": "Submitted & Approved",
+        "action": "View"
+      },
+      {
+        "period": "May 1 - 15, 2024",
+        "days": "15 days",
+        "submittedOn": "May 15, 2024",
+        "hours": "80h 00m",
+        "status": "Submitted & Approved",
+        "action": "View"
+      },
+      {
+        "period": "Apr 16 - 30, 2024",
+        "days": "15 days",
+        "submittedOn": "Apr 25, 2024",
+        "hours": "74h 30m",
+        "status": "Submitted & Approved",
+        "action": "View"
+      }
+    ],
+    "footerNote": "Only the last 3 months of time sheets are stored."
+  },
+  "stats": [
+    { "label": "Total Hours", "value": "48h 00m", "note": "This period", "tone": "blue" },
+    { "label": "Overtime Hours", "value": "0h 00m", "note": "This period", "tone": "amber" },
+    { "label": "Worked Days", "value": "6 Days", "note": "This period", "tone": "green" },
+    { "label": "Leave Days", "value": "0 Days", "note": "This period", "tone": "violet" }
+  ]
+}

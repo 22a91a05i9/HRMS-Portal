@@ -1,0 +1,66 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "loans": [
+    {
+      "id": "LOAN-001",
+      "loanType": "Salary Advance",
+      "amount": 50000,
+      "disburseDate": "Apr 1, 2024",
+      "tenure": "12 months",
+      "status": "Active",
+      "interestRate": "0%",
+      "monthlyEMI": 4167,
+      "paidEMI": 1,
+      "pendingEMI": 11,
+      "remainingBalance": 45833,
+      "nextEMIDate": "Jun 1, 2024"
+    },
+    {
+      "id": "LOAN-002",
+      "loanType": "Personal Loan",
+      "amount": 200000,
+      "disburseDate": "Jan 1, 2023",
+      "tenure": "24 months",
+      "status": "Active",
+      "interestRate": "10.5%",
+      "monthlyEMI": 8950,
+      "paidEMI": 16,
+      "pendingEMI": 8,
+      "remainingBalance": 71600,
+      "nextEMIDate": "Jun 1, 2024"
+    },
+    {
+      "id": "LOAN-003",
+      "loanType": "Festival Advance",
+      "amount": 25000,
+      "disburseDate": "Apr 1, 2024",
+      "tenure": "6 months",
+      "status": "Active",
+      "interestRate": "0%",
+      "monthlyEMI": 4167,
+      "paidEMI": 1,
+      "pendingEMI": 5,
+      "remainingBalance": 20833,
+      "nextEMIDate": "Jun 1, 2024"
+    }
+  ],
+  "loanApplications": [
+    {
+      "id": "LA-001",
+      "loanType": "Home Loan",
+      "amount": 2000000,
+      "tenure": "180 months",
+      "status": "Under Review",
+      "applicationDate": "May 1, 2024",
+      "expectedDecisionDate": "Jun 15, 2024"
+    }
+  ],
+  "summary": {
+    "totalOutstandingLoans": 138233,
+    "monthlyEMI": 17284,
+    "totalLoansAvailed": 275000
+  }
+}

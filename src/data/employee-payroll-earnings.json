@@ -1,0 +1,53 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "earnings": [
+    {
+      "id": "EA-001",
+      "type": "Performance Bonus",
+      "month": "May 2024",
+      "amount": 10000,
+      "status": "Processed",
+      "processedDate": "May 31, 2024",
+      "remarks": "Q1 Performance Bonus"
+    },
+    {
+      "id": "EA-002",
+      "type": "Referral Bonus",
+      "month": "April 2024",
+      "amount": 5000,
+      "status": "Processed",
+      "processedDate": "Apr 30, 2024",
+      "remarks": "Employee referral bonus"
+    },
+    {
+      "id": "EA-003",
+      "type": "Annual Bonus",
+      "month": "March 2024",
+      "amount": 50000,
+      "status": "Processed",
+      "processedDate": "Mar 31, 2024",
+      "remarks": "Annual performance bonus"
+    }
+  ],
+  "ltaClaims": [
+    {
+      "id": "LTA-001",
+      "claimYear": "2024",
+      "amount": 100000,
+      "status": "Approved",
+      "approvedDate": "May 15, 2024",
+      "travelDetails": "Bangalore to Delhi",
+      "travelDate": "June 1-8, 2024"
+    }
+  ],
+  "gratuity": {
+    "eligibleYears": 2.5,
+    "status": "Not Yet Due",
+    "nextEligibleDate": "Dec 31, 2026",
+    "estimatedAmount": 250000
+  },
+  "arrears": []
+}

@@ -1,0 +1,99 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "avatar": "S"
+  },
+  "reimbursements": [
+    {
+      "id": "REIMB-001",
+      "date": "May 20, 2024",
+      "category": "Travel",
+      "description": "Flight ticket to Mumbai for client meeting",
+      "amount": 8500,
+      "currency": "INR",
+      "status": "Approved",
+      "approvedDate": "May 22, 2024",
+      "attachments": 1,
+      "receipt": "flight-receipt.pdf"
+    },
+    {
+      "id": "REIMB-002",
+      "date": "May 18, 2024",
+      "category": "Meals",
+      "description": "Team lunch during project kickoff",
+      "amount": 2500,
+      "currency": "INR",
+      "status": "Pending",
+      "approvedDate": null,
+      "attachments": 1,
+      "receipt": "meal-receipt.jpg"
+    },
+    {
+      "id": "REIMB-003",
+      "date": "May 15, 2024",
+      "category": "Internet",
+      "description": "Monthly internet bill for work from home",
+      "amount": 1200,
+      "currency": "INR",
+      "status": "Approved",
+      "approvedDate": "May 16, 2024",
+      "attachments": 1,
+      "receipt": "internet-bill.pdf"
+    },
+    {
+      "id": "REIMB-004",
+      "date": "May 10, 2024",
+      "category": "Training",
+      "description": "Online certification course",
+      "amount": 5000,
+      "currency": "INR",
+      "status": "Rejected",
+      "rejectionReason": "Outside approved category",
+      "attachments": 1,
+      "receipt": "course-receipt.pdf"
+    }
+  ],
+  "claimTypes": [
+    {
+      "type": "Travel",
+      "icon": "plane",
+      "maxAmount": 25000,
+      "frequency": "Per trip",
+      "requiresApproval": true
+    },
+    {
+      "type": "Meals",
+      "icon": "food",
+      "maxAmount": 5000,
+      "frequency": "Per month",
+      "requiresApproval": false
+    },
+    {
+      "type": "Internet",
+      "icon": "wifi",
+      "maxAmount": 2000,
+      "frequency": "Per month",
+      "requiresApproval": false
+    },
+    {
+      "type": "Training",
+      "icon": "book",
+      "maxAmount": 10000,
+      "frequency": "Per quarter",
+      "requiresApproval": true
+    },
+    {
+      "type": "Medical",
+      "icon": "medical",
+      "maxAmount": 15000,
+      "frequency": "Per claim",
+      "requiresApproval": true
+    }
+  ],
+  "summary": {
+    "totalReimbursed": 11700,
+    "pendingAmount": 2500,
+    "rejectedAmount": 5000
+  }
+}

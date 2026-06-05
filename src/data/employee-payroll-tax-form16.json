@@ -1,0 +1,52 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "employeeId": "#EMP-1001"
+  },
+  "form16": [
+    {
+      "id": "F16-2024",
+      "assessmentYear": "2024-25",
+      "financialYear": "2023-24",
+      "issueDate": "May 31, 2024",
+      "panNumber": "ABCDE1234F",
+      "employerName": "Tech Company Ltd",
+      "employerPAN": "AABCU1234C",
+      "employerCIN": "U74999KA2015PLC123456",
+      "salaryEarned": 927500,
+      "taxDeducted": 136350,
+      "status": "Ready for Download",
+      "downloadUrl": "/documents/form16-2024",
+      "verifiedBy": "Finance Department",
+      "verifiedDate": "May 30, 2024"
+    },
+    {
+      "id": "F16-2023",
+      "assessmentYear": "2023-24",
+      "financialYear": "2022-23",
+      "issueDate": "May 31, 2023",
+      "panNumber": "ABCDE1234F",
+      "employerName": "Tech Company Ltd",
+      "employerPAN": "AABCU1234C",
+      "employerCIN": "U74999KA2015PLC123456",
+      "salaryEarned": 850000,
+      "taxDeducted": 125000,
+      "status": "Downloaded",
+      "downloadUrl": "/documents/form16-2023",
+      "verifiedBy": "Finance Department",
+      "verifiedDate": "May 30, 2023"
+    }
+  ],
+  "tdsSummary": {
+    "financialYear": "2023-24",
+    "totalTDSDeducted": 136350,
+    "totalTaxableIncome": 927500,
+    "effectiveTaxRate": "14.7%"
+  },
+  "taxCompliance": {
+    "status": "Compliant",
+    "lastUpdated": "May 31, 2024",
+    "remarks": "All tax obligations up to date"
+  }
+}

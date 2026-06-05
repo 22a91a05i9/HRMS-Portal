@@ -1,0 +1,39 @@
+{
+  "employmentInfo": {
+    "employeeId": "#EMP-1001",
+    "joiningDate": "15 Jan 2022",
+    "employmentType": "Full-Time",
+    "department": "Analytics",
+    "designation": "Senior Data Analyst",
+    "reportingManager": "Alex Morgan"
+  },
+  "compensation": {
+    "ctc": "₹12,00,000",
+    "baseSalary": "₹7,50,000",
+    "hra": "₹2,25,000",
+    "da": "₹1,50,000",
+    "grossSalary": "₹11,25,000"
+  },
+  "workLocation": {
+    "primary": "Bangalore",
+    "address": "Tech Park, Whitefield, Bangalore"
+  },
+  "performanceRating": {
+    "lastRating": "4.5/5.0",
+    "ratingDate": "Dec 2024"
+  },
+  "certifications": [
+    {
+      "title": "Google Analytics Certification",
+      "issuer": "Google",
+      "issueDate": "20 Jun 2023",
+      "expiryDate": "20 Jun 2025"
+    },
+    {
+      "title": "Advanced SQL",
+      "issuer": "DataCamp",
+      "issueDate": "15 Mar 2024",
+      "expiryDate": null
+    }
+  ]
+}

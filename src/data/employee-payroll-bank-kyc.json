@@ -1,0 +1,48 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "bankDetails": {
+    "bankName": "HDFC Bank",
+    "accountHolderName": "Sanjana Kumar",
+    "accountNumber": "XXXX XXXX XXXX 8124",
+    "ifscCode": "HDFC0000001",
+    "accountType": "Savings",
+    "accountStatus": "Active",
+    "verificationStatus": "Verified",
+    "verifiedDate": "Jan 15, 2022"
+  },
+  "kycDocuments": {
+    "panCard": {
+      "number": "ABCDE1234F",
+      "status": "Verified",
+      "expiryDate": null,
+      "uploadedDate": "Jan 15, 2022"
+    },
+    "aadhaar": {
+      "number": "XXXX XXXX 9012",
+      "status": "Verified",
+      "expiryDate": null,
+      "uploadedDate": "Jan 15, 2022"
+    },
+    "passport": {
+      "number": "P12345678",
+      "status": "Verified",
+      "expiryDate": "Dec 31, 2032",
+      "uploadedDate": "Jan 15, 2022"
+    },
+    "drivingLicense": {
+      "number": "DL-0123456789",
+      "status": "Uploaded",
+      "expiryDate": "Mar 31, 2028",
+      "uploadedDate": "Feb 20, 2023"
+    }
+  },
+  "kycCompliance": {
+    "overallStatus": "Compliant",
+    "lastUpdated": "May 25, 2024",
+    "nextReviewDate": "May 25, 2025",
+    "remarks": "All KYC documents verified and compliant"
+  }
+}

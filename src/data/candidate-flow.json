@@ -1,0 +1,64 @@
+{
+  "onboarding": {
+    "steps": [
+      "candidate-onboarding",
+      "candidate-onboarding-step2",
+      "candidate-onboarding-step3",
+      "candidate-onboarding-step4",
+      "candidate-onboarding-step5",
+      "candidate-onboarding-step6",
+      "candidate-onboarding-success"
+    ],
+    "initialForm": {
+      "firstName": "",
+      "middleName": "",
+      "lastName": "",
+      "email": "",
+      "phone": "",
+      "dateOfBirth": "",
+      "gender": "",
+      "addressLine1": "",
+      "addressLine2": "",
+      "city": "",
+      "state": "",
+      "postalCode": "",
+      "country": "",
+      "degree": "",
+      "institution": "",
+      "graduationYear": "",
+      "company": "",
+      "designation": "",
+      "experienceYears": "",
+      "aadhaar": "",
+      "pan": "",
+      "bankName": "",
+      "accountNumber": "",
+      "ifsc": "",
+      "signatureName": ""
+    },
+    "documents": {
+      "profilePhoto": {
+        "name": "",
+        "status": "pending"
+      },
+      "resume": {
+        "name": "",
+        "status": "pending"
+      },
+      "employmentLetters": {
+        "count": 0,
+        "status": "pending"
+      }
+    },
+    "offerStatus": {
+      "status": "accepted",
+      "backgroundCheck": {
+        "progress": 60,
+        "criminalRecord": "cleared",
+        "employmentHistory": "verifying",
+        "education": "queued",
+        "dueLabel": "Due in 3 days"
+      }
+    }
+  }
+}

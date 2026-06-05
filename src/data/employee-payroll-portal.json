@@ -1,0 +1,54 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "avatar": "S"
+  },
+  "payrollMetrics": [
+    {
+      "label": "Take Home Salary",
+      "value": "Rs 78,450",
+      "change": "+5.2%",
+      "period": "vs Apr 2025",
+      "icon": "rupee"
+    },
+    {
+      "label": "Reimbursements",
+      "value": "Rs 8,500",
+      "change": "+12.5%",
+      "period": "vs Apr 2025",
+      "icon": "card"
+    }
+  ],
+  "salaryOverview": {
+    "period": "Jan to May 2025",
+    "months": [
+      { "month": "Jan", "amount": 72000 },
+      { "month": "Feb", "amount": 74500 },
+      { "month": "Mar", "amount": 75200 },
+      { "month": "Apr", "amount": 74600 },
+      { "month": "May", "amount": 78450 }
+    ]
+  },
+  "recentPayslip": {
+    "month": "May 2025",
+    "netPay": "Rs 78,450",
+    "paymentDate": "31 May 2025",
+    "bankAccount": "XXXX XXXX 1234",
+    "payPeriod": "1 - 31 May 2025"
+  },
+  "announcements": [
+    {
+      "title": "IT Declaration Deadline",
+      "message": "Submit your investment proof by May 31, 2025",
+      "type": "deadline",
+      "icon": "calendar"
+    },
+    {
+      "title": "New Benefit - Health Insurance",
+      "message": "Comprehensive health coverage added for all employees",
+      "type": "info",
+      "icon": "info"
+    }
+  ]
+}

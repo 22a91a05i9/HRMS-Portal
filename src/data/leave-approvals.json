@@ -1,0 +1,193 @@
+{
+  "header": {
+    "title": "Leave Approvals",
+    "subtitle": "Review and approve leave requests from your team"
+  },
+  "tabs": ["Pending", "Approved", "Rejected"],
+  "filters": [
+    { "type": "search", "key": "search", "placeholder": "Search by employee name..." },
+    {
+      "type": "select",
+      "key": "leaveType",
+      "label": "Leave Type",
+      "allLabel": "All Leave Types",
+      "options": ["Casual Leave (CL)", "Annual Leave (AL)", "Sick Leave (SL)", "Earned Leave", "Personal Leave"]
+    },
+    {
+      "type": "select",
+      "key": "dateRange",
+      "label": "Date Range",
+      "allLabel": "All Dates",
+      "options": ["May 2024", "Second Half of May", "3 Days or More"]
+    },
+    {
+      "type": "select",
+      "key": "department",
+      "label": "Department",
+      "allLabel": "All Departments",
+      "options": ["Design", "Engineering", "Product", "HR"]
+    },
+    {
+      "type": "select",
+      "key": "quickFilter",
+      "label": "Filters",
+      "allLabel": "All Requests",
+      "options": ["Pending Only", "Multi-day Leave", "Low Balance"]
+    }
+  ],
+  "tableColumns": ["Employee", "Leave Type", "Date Range", "Days", "Reason", "Status", "Actions"],
+  "metrics": [
+    {
+      "label": "Pending Requests",
+      "note": "Requests waiting for approval",
+      "tone": "pending",
+      "icon": "P",
+      "status": "Pending"
+    },
+    {
+      "label": "Approved (This Week)",
+      "note": "Requests approved this week",
+      "tone": "approved",
+      "icon": "A",
+      "status": "Approved",
+      "fallbackValue": 12
+    },
+    {
+      "label": "Rejected (This Week)",
+      "note": "Requests rejected this week",
+      "tone": "rejected",
+      "icon": "R",
+      "status": "Rejected",
+      "fallbackValue": 3
+    }
+  ],
+  "requestTemplatePool": [
+    { "employee": "Alex Carter", "role": "UI Designer", "avatar": "AC", "avatarClass": "avatar-sarah" },
+    { "employee": "Priya Shah", "role": "HR Executive", "avatar": "PS", "avatarClass": "avatar-michael" },
+    { "employee": "Rahul Mehta", "role": "QA Engineer", "avatar": "RM", "avatarClass": "avatar-emily" }
+  ],
+  "seedRequests": [
+    {
+      "id": 101,
+      "employee": "Sarah Johnson",
+      "role": "UI/UX Designer",
+      "department": "Design",
+      "avatar": "SJ",
+      "avatarClass": "avatar-sarah",
+      "type": "CL",
+      "leaveType": "Casual Leave (CL)",
+      "fromDate": "May 15, 2024",
+      "toDate": "May 16, 2024",
+      "range": "May 15-16",
+      "days": 2,
+      "reason": "Family function",
+      "status": "Pending",
+      "availableBalance": "8 / 12 Days",
+      "history": [
+        ["Apr 10-11", "Casual Leave (CL) - Approved"],
+        ["Feb 5", "Sick Leave (SL) - Approved"],
+        ["Jan 12", "Comp-Off (CO) - Approved"]
+      ]
+    },
+    {
+      "id": 102,
+      "employee": "Michael Brown",
+      "role": "Frontend Developer",
+      "department": "Engineering",
+      "avatar": "MB",
+      "avatarClass": "avatar-michael",
+      "type": "AL",
+      "leaveType": "Annual Leave (AL)",
+      "fromDate": "May 20, 2024",
+      "toDate": "May 22, 2024",
+      "range": "May 20-22",
+      "days": 3,
+      "reason": "Fever and cold",
+      "status": "Pending",
+      "availableBalance": "10 / 15 Days",
+      "history": [
+        ["Mar 18", "Sick Leave (SL) - Approved"],
+        ["Feb 22-23", "Annual Leave (AL) - Approved"]
+      ]
+    },
+    {
+      "id": 103,
+      "employee": "Emily Davis",
+      "role": "Product Manager",
+      "department": "Product",
+      "avatar": "ED",
+      "avatarClass": "avatar-emily",
+      "type": "SL",
+      "leaveType": "Sick Leave (SL)",
+      "fromDate": "May 27, 2024",
+      "toDate": "May 29, 2024",
+      "range": "May 27-29",
+      "days": 3,
+      "reason": "Personal work",
+      "status": "Pending",
+      "availableBalance": "6 / 12 Days",
+      "history": [
+        ["Apr 2", "Work From Home - Approved"],
+        ["Jan 8", "Sick Leave (SL) - Approved"]
+      ]
+    },
+    {
+      "id": 104,
+      "employee": "Daniel Lee",
+      "role": "Backend Developer",
+      "department": "Engineering",
+      "avatar": "DL",
+      "avatarClass": "avatar-michael",
+      "type": "EL",
+      "leaveType": "Earned Leave",
+      "fromDate": "May 24, 2024",
+      "toDate": "May 28, 2024",
+      "range": "May 24-28",
+      "days": 5,
+      "reason": "Outstation travel",
+      "status": "Pending",
+      "availableBalance": "7 / 18 Days",
+      "history": [
+        ["Mar 11-12", "Earned Leave - Approved"],
+        ["Jan 19", "Casual Leave (CL) - Approved"]
+      ]
+    },
+    {
+      "id": 105,
+      "employee": "Neha Verma",
+      "role": "HR Executive",
+      "department": "HR",
+      "avatar": "NV",
+      "avatarClass": "avatar-sarah",
+      "type": "PL",
+      "leaveType": "Personal Leave",
+      "fromDate": "May 30, 2024",
+      "toDate": "May 31, 2024",
+      "range": "May 30-31",
+      "days": 2,
+      "reason": "Personal commitments",
+      "status": "Pending",
+      "availableBalance": "5 / 10 Days",
+      "history": [
+        ["Apr 5", "Personal Leave - Approved"],
+        ["Feb 14", "Sick Leave (SL) - Approved"]
+      ]
+    }
+  ],
+  "detailPanel": {
+    "title": "Leave Request Details",
+    "reasonLabel": "Reason",
+    "historyLabel": "Previous History",
+    "commentPlaceholder": "Add Comment (Optional)",
+    "actions": {
+      "reject": "Reject",
+      "approve": "Approve"
+    },
+    "fields": [
+      { "label": "Leave Type", "key": "leaveType" },
+      { "label": "Duration", "key": "duration" },
+      { "label": "Total Days", "key": "totalDays" },
+      { "label": "Available Balance", "key": "availableBalance", "className": "manager-detail-link" }
+    ]
+  }
+}

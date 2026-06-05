@@ -1,0 +1,26 @@
+{
+  "attendancePeriod": "May 01 - May 31, 2026",
+  "summary": {
+    "totalDays": 22,
+    "present": 20,
+    "absent": 2,
+    "attendancePercentage": 91
+  },
+  "attendanceByWeek": [
+    {
+      "week": "Week 1",
+      "days": [
+        { "date": "1", "day": "Wed", "status": "Present" },
+        { "date": "2", "day": "Thu", "status": "Present" },
+        { "date": "3", "day": "Fri", "status": "Present" },
+        { "date": "4", "day": "Sat", "status": "Weekend" },
+        { "date": "5", "day": "Sun", "status": "Weekend" }
+      ]
+    }
+  ],
+  "recentAttendance": [
+    { "date": "May 24, 2026", "checkIn": "09:15 AM", "checkOut": "06:30 PM", "duration": "9h 15m" },
+    { "date": "May 23, 2026", "checkIn": "09:00 AM", "checkOut": "06:00 PM", "duration": "9h 00m" },
+    { "date": "May 22, 2026", "checkIn": "09:30 AM", "checkOut": "06:45 PM", "duration": "9h 15m" }
+  ]
+}

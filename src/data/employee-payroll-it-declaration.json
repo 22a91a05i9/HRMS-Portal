@@ -1,0 +1,69 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "itDeclaration": {
+    "assessmentYear": "2024-25",
+    "declarationStatus": "Submitted",
+    "submissionDate": "Apr 30, 2024",
+    "approvalStatus": "Approved",
+    "approvedDate": "May 5, 2024"
+  },
+  "expectedIncome": {
+    "salaryIncome": 950000,
+    "rentalIncome": 0,
+    "capitalGains": 0,
+    "otherIncome": 0,
+    "totalExpectedIncome": 950000
+  },
+  "deductions": {
+    "standardDeduction": 50000,
+    "section80C": {
+      "label": "Investment u/s 80C",
+      "amount": 150000,
+      "eligible": true,
+      "documents": ["PPF_Statement.pdf", "LIC_Premium.pdf"]
+    },
+    "section80D": {
+      "label": "Health Insurance u/s 80D",
+      "amount": 25000,
+      "eligible": true,
+      "documents": ["Health_Insurance_Premium.pdf"]
+    },
+    "section80E": {
+      "label": "Education Loan Interest u/s 80E",
+      "amount": 0,
+      "eligible": false,
+      "documents": []
+    },
+    "section80G": {
+      "label": "Charitable Donations u/s 80G",
+      "amount": 10000,
+      "eligible": true,
+      "documents": ["Charity_Receipt.pdf"]
+    }
+  },
+  "householdExpenses": {
+    "rentPaid": 60000,
+    "investmentInHome": 0,
+    "homeLoanInterest": 0
+  },
+  "investmentDetails": [
+    {
+      "investmentType": "Public Provident Fund (PPF)",
+      "amount": 150000,
+      "status": "Submitted"
+    },
+    {
+      "investmentType": "Life Insurance Premium",
+      "amount": 25000,
+      "status": "Pending"
+    }
+  ],
+  "taxEstimate": {
+    "estimatedTaxableIncome": 775000,
+    "estimatedTaxLiability": 115000,
+    "estimatedTaxRefund": 5000
+  }
+}

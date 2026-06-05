@@ -1,0 +1,59 @@
+{
+  "personalInfo": {
+    "fullName": "Sanjana",
+    "dateOfBirth": "12 Mar 1994",
+    "gender": "Female",
+    "bloodGroup": "B+",
+    "maritalStatus": "Unmarried",
+    "nationality": "Indian"
+  },
+  "contactInfo": {
+    "email": "sanjana@company.com",
+    "phone": "+91 98765 43210",
+    "address": "123 Main Street, Bangalore, Karnataka 560001"
+  },
+  "familyDetails": {
+    "totalMembers": 4,
+    "family": [
+      {
+        "name": "Sarah Carter",
+        "relationship": "Spouse",
+        "dob": "15 Jun 1996"
+      },
+      {
+        "name": "Emma Carter",
+        "relationship": "Child",
+        "dob": "20 Aug 2020"
+      },
+      {
+        "name": "James Carter",
+        "relationship": "Child",
+        "dob": "10 Dec 2022"
+      },
+      {
+        "name": "Robert Scott",
+        "relationship": "Parent",
+        "dob": "5 Feb 1965"
+      }
+    ]
+  },
+  "emergencyContact": {
+    "name": "Alex Morgan",
+    "relationship": "Brother",
+    "phone": "+91 98765 43211"
+  },
+  "documents": [
+    {
+      "type": "Passport",
+      "number": "A12345678",
+      "expiryDate": "15 Dec 2032",
+      "status": "Verified"
+    },
+    {
+      "type": "Aadhaar",
+      "number": "1234 5678 9012",
+      "expiryDate": "N/A",
+      "status": "Verified"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst"
+  },
+  "pfDetails": {
+    "pfNumber": "KA/ABC/12345/001234",
+    "uan": "123456789012",
+    "enrollmentDate": "Jan 15, 2022",
+    "memberStatus": "Active",
+    "registrationStatus": "Registered",
+    "contribution": {
+      "employeeContribution": 1250,
+      "employerContribution": 1250,
+      "totalMonthlyContribution": 2500,
+      "contributionPercentage": "12%"
+    },
+    "balance": {
+      "lastUpdatedDate": "May 31, 2024",
+      "totalBalance": 157500,
+      "employeeShare": 78750,
+      "employerShare": 78750,
+      "penalInterest": 0
+    }
+  },
+  "esiDetails": {
+    "esiNumber": "35KA123456789012345",
+    "enrollmentDate": "Jan 15, 2022",
+    "memberStatus": "Active",
+    "registrationStatus": "Registered",
+    "contribution": {
+      "employeeContribution": 825,
+      "employerContribution": 3675,
+      "totalMonthlyContribution": 4500,
+      "contributionPercentage": "4.75% (Employee) + 10.75% (Employer)"
+    },
+    "eligibility": {
+      "medicalBenefits": true,
+      "disabilityBenefits": true,
+      "dependencyBenefits": true,
+      "employmentInjuryBenefits": true
+    }
+  },
+  "statementOfAccount": [
+    {
+      "month": "May 2024",
+      "pfContribution": 2500,
+      "esiContribution": 4500,
+      "pfBalance": 157500,
+      "esiBalance": "Active"
+    },
+    {
+      "month": "Apr 2024",
+      "pfContribution": 2500,
+      "esiContribution": 4500,
+      "pfBalance": 155000,
+      "esiBalance": "Active"
+    }
+  ],
+  "compliance": {
+    "status": "Compliant",
+    "lastAudit": "Mar 15, 2024",
+    "nextAuditDue": "Sep 15, 2024"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "employee": {
+    "name": "Sanjana",
+    "role": "Data Analyst",
+    "avatar": "S"
+  },
+  "personalInfo": {
+    "fullName": "Sanjana Kumar",
+    "dateOfBirth": "12 Mar 1994",
+    "gender": "Female",
+    "bloodGroup": "B+",
+    "maritalStatus": "Unmarried",
+    "nationality": "Indian"
+  },
+  "contactInfo": {
+    "email": "sanjana@company.com",
+    "phone": "+91 98765 43210",
+    "address": "123 Main Street, Bangalore, Karnataka 560001"
+  },
+  "governmentIds": {
+    "panCard": {
+      "number": "ABCDE1234F",
+      "status": "Verified",
+      "uploadDate": "Jan 15, 2022"
+    },
+    "aadhaar": {
+      "number": "1234 5678 9012",
+      "status": "Verified",
+      "uploadDate": "Jan 15, 2022"
+    },
+    "passport": {
+      "number": "P12345678",
+      "expiryDate": "Dec 15, 2032",
+      "status": "Verified",
+      "uploadDate": "Jan 15, 2022"
+    }
+  },
+  "familyDetails": {
+    "totalMembers": 4,
+    "family": [
+      {
+        "name": "Rajesh Kumar",
+        "relationship": "Father",
+        "dob": "05 Feb 1960",
+        "occupation": "Retired"
+      },
+      {
+        "name": "Priya Kumar",
+        "relationship": "Mother",
+        "dob": "20 Aug 1965",
+        "occupation": "Homemaker"
+      },
+      {
+        "name": "Arjun Kumar",
+        "relationship": "Brother",
+        "dob": "10 Dec 1996",
+        "occupation": "Software Developer"
+      }
+    ]
+  },
+  "emergencyContact": {
+    "name": "Arjun Kumar",
+    "relationship": "Brother",
+    "phone": "+91 98765 43211",
+    "email": "arjun.kumar@email.com"
+  },
+  "medicalInfo": {
+    "allergies": "None known",
+    "chronicConditions": "None",
+    "insuranceProvider": "HDFC Health Insurance",
+    "policyNumber": "HDFCHEALTH123456"
+  }
+}

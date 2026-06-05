@@ -1,0 +1,360 @@
+{
+  "leaveBalance": [
+    {
+      "leaveType": "Casual Leave",
+      "balance": 8,
+      "used": 4,
+      "total": 12,
+      "color": "blue"
+    },
+    {
+      "leaveType": "Sick Leave",
+      "balance": 6,
+      "used": 2,
+      "total": 12,
+      "color": "green"
+    },
+    {
+      "leaveType": "Annual Leave",
+      "balance": 10,
+      "used": 5,
+      "total": 15,
+      "color": "amber"
+    },
+    {
+      "leaveType": "Comp-Off",
+      "balance": 3,
+      "used": 2,
+      "total": 5,
+      "color": "red"
+    }
+  ],
+  "leaveRequests": [
+    {
+      "id": 1,
+      "requestId": "LR-2026-00124",
+      "type": "Casual Leave",
+      "fromDate": "May 15, 2024",
+      "toDate": "May 16, 2024",
+      "days": 2,
+      "appliedOn": "May 10",
+      "status": "Approved",
+      "reason": "Personal work",
+      "managerComment": "\"Approved. Take care!\""
+    },
+    {
+      "id": 2,
+      "requestId": "LR-2026-00123",
+      "type": "Sick Leave",
+      "fromDate": "May 10, 2024",
+      "toDate": "May 10, 2024",
+      "days": 1,
+      "appliedOn": "May 9",
+      "status": "Approved",
+      "reason": "Medical appointment",
+      "managerComment": "\"Approved. Take care!\""
+    }
+  ],
+  "weeklySchedule": [
+    { "day": "Monday", "status": "Working" },
+    { "day": "Tuesday", "status": "Working" },
+    { "day": "Wednesday", "status": "Leave" },
+    { "day": "Thursday", "status": "Working" },
+    { "day": "Friday", "status": "Working" },
+    { "day": "Saturday", "status": "Weekend" },
+    { "day": "Sunday", "status": "Weekend" }
+  ],
+  "viewConfig": {
+    "title": "Leave Management",
+    "subtitle": "Manage your leaves, tasks and overtime for the week",
+    "rangeLabel": "May 12 - May 18, 2024",
+    "topbar": {
+      "managerAriaLabel": "Open manager view",
+      "managerTitle": "Manager View",
+      "previousAriaLabel": "Previous week",
+      "nextAriaLabel": "Next week",
+      "portalLabel": "Portal",
+      "portalView": "employee-leave-dashboard",
+      "todayLabel": "Today",
+      "notificationsAriaLabel": "Notifications",
+      "profileAriaLabel": "Profile"
+    },
+    "boardTabs": [
+      {
+        "label": "Week View",
+        "view": "employee-leave",
+        "active": true
+      },
+      {
+        "label": "Time Sheet",
+        "view": "employee-time-sheet",
+        "active": false
+      }
+    ],
+    "boardTitle": "Week View",
+    "boardSubtitle": "Time Sheet",
+    "filterLabel": "Filters",
+    "gridLabels": {
+      "category": "Category"
+    },
+    "sideLabels": {
+      "balance": "Leave Balance",
+      "balancePeriod": "FY 2024",
+      "apply": "Apply Leave",
+      "upcoming": "Upcoming Leaves"
+    },
+    "weekDays": [
+      { "day": "Mon", "date": "12" },
+      { "day": "Tue", "date": "13" },
+      { "day": "Wed", "date": "14" },
+      { "day": "Thu", "date": "15", "active": true },
+      { "day": "Fri", "date": "16" },
+      { "day": "Sat", "date": "17", "muted": true },
+      { "day": "Sun", "date": "18", "muted": true }
+    ],
+    "boardRows": [
+      {
+        "label": "Project Tasks",
+        "tone": "blue",
+        "items": [
+          { "day": 0, "title": "Project Tasks", "note": "3 items", "size": "md" },
+          { "day": 1, "title": "Mobile App Design", "note": "4h", "size": "lg" },
+          { "day": 2, "title": "Dashboard Dev", "note": "5h", "size": "md" },
+          { "day": 3, "title": "API Integration", "note": "4h", "size": "md" }
+        ]
+      },
+      {
+        "label": "Misc Tasks",
+        "tone": "orange",
+        "items": [
+          { "day": 0, "title": "Misc Tasks", "note": "4 items", "size": "sm" },
+          { "day": 1, "title": "Team Meeting", "note": "1h", "size": "lg" },
+          { "day": 2, "title": "Documentation", "note": "2h", "size": "lg" },
+          { "day": 3, "title": "Bug Fixing", "note": "2h", "size": "md" },
+          { "day": 4, "title": "Report Update", "note": "1h", "size": "md" }
+        ]
+      },
+      {
+        "label": "Leaves",
+        "tone": "yellow",
+        "items": [
+          { "day": 3, "title": "Casual Leave", "note": "Thu - Fri", "size": "leave" },
+          { "day": 4, "title": "CL cont.", "note": "", "size": "sm" }
+        ]
+      },
+      {
+        "label": "Comp-Off",
+        "tone": "violet",
+        "items": [
+          { "day": 1, "title": "Comp-Off", "note": "1 Day", "size": "lg" }
+        ]
+      },
+      {
+        "label": "OT (Day)",
+        "tone": "indigo",
+        "items": [
+          { "day": 1, "title": "1h 30m", "note": "", "size": "chip" }
+        ]
+      },
+      {
+        "label": "OT (Pre-Shift)",
+        "tone": "teal",
+        "items": [
+          { "day": 2, "title": "45m", "note": "", "size": "chip" }
+        ]
+      },
+      {
+        "label": "OT (Post-Shift)",
+        "tone": "lavender",
+        "items": [
+          { "day": 3, "title": "--", "note": "", "size": "chip muted" }
+        ]
+      }
+    ],
+    "legend": [
+      { "label": "Project Tasks", "tone": "blue" },
+      { "label": "Misc Tasks", "tone": "orange" },
+      { "label": "Leaves", "tone": "yellow" },
+      { "label": "Comp-Off", "tone": "violet" },
+      { "label": "OT Day", "tone": "indigo" },
+      { "label": "OT Pre-Shift", "tone": "teal" },
+      { "label": "OT Post-Shift", "tone": "lavender" }
+    ],
+    "stats": [
+      { "key": "workHours", "label": "Total Work", "value": "42h 15m", "note": "Hours This Week", "tone": "blue", "icon": "O" },
+      { "key": "overtime", "label": "Overtime Work", "value": "9h 15m", "note": "Hours This Week", "tone": "green", "icon": "+" },
+      { "key": "leaveDays", "label": "Leave Days", "value": null, "note": "This Week", "tone": "yellow", "icon": "L", "valueSuffix": "Days" },
+      { "key": "compOff", "label": "Comp-Off", "value": null, "note": "This Week", "tone": "violet", "icon": "C", "valueSuffix": "Day" }
+    ],
+    "upcomingLeaves": {
+      "limit": 3,
+      "viewAllLabel": "View All",
+      "dayLabel": "Day",
+      "daysLabel": "Days"
+    },
+    "applyForm": {
+      "submitLabel": "Apply Leave",
+      "labels": {
+        "leaveType": "Leave Type",
+        "fromDate": "From Date",
+        "toDate": "To Date",
+        "reason": "Reason"
+      },
+      "placeholders": {
+        "leaveType": "Select leave type",
+        "reason": "Enter reason for leave..."
+      },
+      "reasonRows": 4,
+      "defaults": {
+        "leaveType": "",
+        "fromDate": "2024-05-15",
+        "toDate": "2024-05-16",
+        "reason": ""
+      }
+    },
+    "myLeaveRequests": {
+      "title": "My Leave Requests",
+      "subtitle": "View and track all your leave requests in one place",
+      "portalLabel": "Employee Portal",
+      "profileRole": "Product Designer",
+      "dateRange": "May 1, 2026 - May 31, 2026",
+      "exportLabel": "Export CSV",
+      "filters": {
+        "statusLabel": "Status",
+        "statusOptions": ["All Status", "Pending", "Approved", "Rejected"],
+        "leaveTypeLabel": "Leave Type",
+        "leaveTypeDefault": "All Types",
+        "dateRangeLabel": "Date Range"
+      },
+      "tableColumns": [
+        "Request ID",
+        "Leave Type",
+        "From - To",
+        "Days",
+        "Applied On",
+        "Status",
+        "Manager Comment",
+        "Action"
+      ],
+      "emptyState": "No leave requests found.",
+      "pagination": {
+        "pageSize": 10,
+        "totalPages": 3,
+        "showingPrefix": "Showing",
+        "entriesSuffix": "entries"
+      }
+    },
+    "leaveCalendar": {
+      "title": "Leave Calendar",
+      "subtitle": "View team leaves - color-coded per leave type - filter by team member",
+      "portalLabel": "Employee Portal",
+      "profileRole": "Product Designer",
+      "viewTabs": ["Month", "Week", "Day"],
+      "activeView": "Month",
+      "currentMonth": "May 2026",
+      "filterLabel": "Filter",
+      "weekdays": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+      "legend": [
+        { "label": "Sick Leave", "tone": "green" },
+        { "label": "Casual Leave", "tone": "amber" },
+        { "label": "Comp-off", "tone": "violet" },
+        { "label": "Half-Day Leave", "tone": "blue" },
+        { "label": "Holiday", "tone": "red" }
+      ],
+      "summary": [
+        { "label": "Total Leaves", "value": "10" },
+        { "label": "Team Members", "value": "9" },
+        { "label": "On Leave", "value": "6" }
+      ],
+      "infoBanner": "Click on any date to view team leave details for that day.",
+      "teamMembersTitle": "Team Members",
+      "allMembersLabel": "All Members",
+      "allMembersChecked": true,
+      "teamSearchPlaceholder": "Search team...",
+      "teamViewAllLabel": "View All (9)",
+      "miniCalendars": [
+        {
+          "month": "May 2026",
+          "days": [
+            ["M", "T", "W", "T", "F", "S", "S"],
+            ["", "", "", "1", "2", "3", "4"],
+            ["5", "6", "7", "8", "9", "10", "11"],
+            ["12", "13", "14", "15", "16", "17", "18"],
+            ["19", "20", "21", "22", "23", "24", "25"],
+            ["26", "27", "28", "29", "30", "31", ""]
+          ],
+          "activeDay": "15"
+        },
+        {
+          "month": "June 2026",
+          "days": [
+            ["M", "T", "W", "T", "F", "S", "S"],
+            ["", "", "", "", "", "", "1"],
+            ["2", "3", "4", "5", "6", "7", "8"],
+            ["9", "10", "11", "12", "13", "14", "15"],
+            ["16", "17", "18", "19", "20", "21", "22"],
+            ["23", "24", "25", "26", "27", "28", "29"],
+            ["30", "", "", "", "", "", ""]
+          ]
+        }
+      ],
+      "teamMembers": [
+        { "name": "Naveena Y", "active": true, "avatarTone": "blue" },
+        { "name": "Vaishnavi M", "avatarTone": "green" },
+        { "name": "Samatha K", "avatarTone": "mint" },
+        { "name": "Afthab", "avatarTone": "amber" },
+        { "name": "Vinuthna Kumar", "avatarTone": "violet" },
+        { "name": "Rohan Sanjay", "avatarTone": "cyan" },
+        { "name": "Krishna", "avatarTone": "blue" },
+        { "name": "Sohail", "avatarTone": "green" },
+        { "name": "Pratap", "avatarTone": "amber" }
+      ],
+      "calendarDays": [
+        { "day": "1", "entries": [{ "name": "Vaishnavi M", "tone": "green" }] },
+        { "day": "5", "entries": [{ "name": "Samatha K", "tone": "green" }] },
+        { "day": "8", "entries": [{ "name": "Afthab", "tone": "violet" }, { "name": "Vinuthna Kumar", "tone": "amber" }] },
+        { "day": "13", "entries": [{ "name": "Naveena Y", "tone": "green" }] },
+        { "day": "15", "entries": [{ "name": "Rohan Sanjay", "tone": "violet" }, { "name": "Krishna", "tone": "amber" }] },
+        { "day": "16", "entries": [{ "name": "Sohail", "tone": "green" }] },
+        { "day": "20", "entries": [{ "name": "Pratap", "tone": "amber" }] },
+        { "day": "23", "entries": [{ "name": "Vinuthna Kumar", "tone": "violet" }] },
+        { "day": "29", "entries": [{ "name": "Vaishnavi M", "tone": "green" }] },
+        { "day": "30", "entries": [{ "name": "Naveena Y", "tone": "amber" }] }
+      ]
+    },
+    "leaveBalanceBreakdown": {
+      "title": "Leave Balance Breakdown",
+      "subtitle": "Track leave type, entitled/accrued/used/pending, remaining, carry forward, and liability position.",
+      "portalLabel": "Employee Portal",
+      "profileRole": "Product Designer",
+      "policyNote": "Policy Note: 1 Day = 1 Calendar Day. Accruals are calculated monthly on the last working day.",
+      "exportLabel": "Export Table",
+      "historyLabel": "Accrual History",
+      "tableTitle": "Leave Balance Details",
+      "tableSubtitle": "Breakdown by specific leave categories for the current period.",
+      "columns": ["Leave Type", "Entitled", "Accrued", "Used", "Pending", "Remaining", "Carry Forward"],
+      "summaryCards": [
+        { "label": "Total Entitled", "value": "28.0", "tone": "blue", "icon": "★" },
+        { "label": "Total Accrued", "value": "16.5", "tone": "amber", "icon": "◔" },
+        { "label": "Total Used", "value": "8.5", "tone": "rose", "icon": "◫" },
+        { "label": "Total Pending", "value": "0.0", "tone": "violet", "icon": "⌛" },
+        { "label": "Total Remaining", "value": "19.5", "tone": "green", "icon": "◌" }
+      ],
+      "rows": [
+        { "leaveType": "Sick Leave (SL)", "tone": "green", "entitled": "10.0", "accrued": "6.0", "used": "3.0", "pending": "0.0", "remaining": "7.0", "carryForward": "2.0" },
+        { "leaveType": "Casual Leave (CL)", "tone": "amber", "entitled": "8.0", "accrued": "5.5", "used": "2.5", "pending": "0.0", "remaining": "5.5", "carryForward": "1.0" },
+        { "leaveType": "Comp-off", "tone": "violet", "entitled": "5.0", "accrued": "3.0", "used": "2.0", "pending": "0.0", "remaining": "3.0", "carryForward": "2.0" },
+        { "leaveType": "Privilege Leave (PL)", "tone": "blue", "entitled": "5.0", "accrued": "2.0", "used": "1.0", "pending": "0.0", "remaining": "4.0", "carryForward": "0.0" }
+      ],
+      "totalRowLabel": "Total Summary",
+      "totalRow": { "entitled": "28.0", "accrued": "16.5", "used": "8.5", "pending": "0.0", "remaining": "19.5", "carryForward": "5.0" },
+      "notesTitle": "Important Notes & Guidelines",
+      "notes": [
+        "Carry Forward: Maximum of 15 days can be carried forward to the next financial year for Privilege Leaves. Excess leaves will be lapsed if not utilized by March 31st.",
+        "Comp-off Validity: Comp-off hours earned must be utilized within 60 days of the weekend/holiday worked, or they will expire from the system.",
+        "Loss of Pay (LOP): Any leave taken beyond the entitled balance will automatically be marked as LOP and deducted from the payroll for that specific month.",
+        "Accrual Policy: Accruals happen on a pro-rata basis monthly. If you join mid-month, leaves will be calculated from your joining date."
+      ]
+    }
+  }
+}

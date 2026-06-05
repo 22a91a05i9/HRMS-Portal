@@ -1,0 +1,44 @@
+{
+  "candidate": {
+    "name": "",
+    "email": "",
+    "phone": "",
+    "avatar": "",
+    "applicationId": "",
+    "appliedPosition": "",
+    "appliedDate": "",
+    "addressHistory": [],
+    "educationHistory": [],
+    "workHistory": []
+  },
+  "currentStatus": {
+    "stage": "Applied",
+    "stageColor": "gray",
+    "progressPercentage": 0,
+    "estimatedDecision": ""
+  },
+  "actionItems": [],
+  "recentUpdates": [],
+  "documents": {
+    "offerLetter": null,
+    "joiningKit": null
+  },
+  "jobs": [
+    { "id": "J1", "title": "Senior Software Engineer", "department": "Engineering", "location": "Remote", "type": "Full-time", "postedDate": "2024-05-01", "description": "Looking for a React expert..." },
+    { "id": "J2", "title": "Product Manager", "department": "Product", "location": "New York", "type": "Full-time", "postedDate": "2024-05-10", "description": "Manage our roadmap..." }
+  ],
+  "employees": [],
+  "adminStats": {
+    "totalApplications": 0,
+    "activeHiring": 0,
+    "hiresThisMonth": 0
+  },
+  "leaveManagement": {
+    "balance": {
+      "paid": 0,
+      "sick": 0,
+      "casual": 0
+    },
+    "history": []
+  }
+}

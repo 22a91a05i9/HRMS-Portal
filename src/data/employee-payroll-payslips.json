@@ -1,0 +1,76 @@
+{
+  "payslips": [
+    {
+      "id": "PS-2024-05",
+      "month": "May 2024",
+      "payPeriod": "May 1 - May 31, 2024",
+      "paymentDate": "May 31, 2024",
+      "status": "Processed",
+      "earnings": {
+        "baseSalary": 62500,
+        "hra": 18750,
+        "da": 12500,
+        "bonus": 5000,
+        "totalEarnings": 98750
+      },
+      "deductions": {
+        "incomeTax": 12350,
+        "pf": 7500,
+        "esi": 825,
+        "professionalTax": 200,
+        "totalDeductions": 20875
+      },
+      "netPay": 77875,
+      "bankAccount": "XXXX XXXX XXXX 8124",
+      "downloadUrl": "/payslips/PS-2024-05"
+    },
+    {
+      "id": "PS-2024-04",
+      "month": "Apr 2024",
+      "payPeriod": "Apr 1 - Apr 30, 2024",
+      "paymentDate": "Apr 30, 2024",
+      "status": "Processed",
+      "earnings": {
+        "baseSalary": 62500,
+        "hra": 18750,
+        "da": 12500,
+        "bonus": 0,
+        "totalEarnings": 93750
+      },
+      "deductions": {
+        "incomeTax": 11350,
+        "pf": 7500,
+        "esi": 825,
+        "professionalTax": 200,
+        "totalDeductions": 19875
+      },
+      "netPay": 73875,
+      "bankAccount": "XXXX XXXX XXXX 8124",
+      "downloadUrl": "/payslips/PS-2024-04"
+    },
+    {
+      "id": "PS-2024-03",
+      "month": "Mar 2024",
+      "payPeriod": "Mar 1 - Mar 31, 2024",
+      "paymentDate": "Mar 31, 2024",
+      "status": "Processed",
+      "earnings": {
+        "baseSalary": 62500,
+        "hra": 18750,
+        "da": 12500,
+        "bonus": 0,
+        "totalEarnings": 93750
+      },
+      "deductions": {
+        "incomeTax": 11350,
+        "pf": 7500,
+        "esi": 825,
+        "professionalTax": 200,
+        "totalDeductions": 19875
+      },
+      "netPay": 73875,
+      "bankAccount": "XXXX XXXX XXXX 8124",
+      "downloadUrl": "/payslips/PS-2024-03"
+    }
+  ]
+}
