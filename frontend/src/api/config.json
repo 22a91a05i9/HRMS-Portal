@@ -1,0 +1,69 @@
+{
+  "apiBaseUrl": "http://192.168.1.186:8001",
+  "requestTimeout": 30000,
+  "retry": {
+    "maxRetries": 3,
+    "retryDelay": 1000
+  },
+  "auth": {
+    "companyEmailDomains": [
+      "company.com",
+      "hrms.com",
+      "acme.com"
+    ],
+    "personalEmailDomains": [
+      "gmail.com",
+      "yahoo.com",
+      "outlook.com",
+      "hotmail.com",
+      "live.com",
+      "icloud.com",
+      "me.com",
+      "aol.com",
+      "proton.me",
+      "protonmail.com"
+    ],
+    "hrEmailDomains": [
+      "employee.com"
+    ]
+  },
+  "endpoints": {
+    "login": "/api/auth/login",
+    "signup": "/api/auth/signup",
+    "forgotPassword": "/api/v1/auth/forgot-password",
+    "resetPassword": "/api/v1/auth/reset-password",
+    "candidateDashboard": "/api/candidate/dashboard",
+    "candidateOnboarding": "/api/candidate/onboarding",
+    "saveCandidateOnboarding": "/api/candidate/onboarding/save",
+    "candidateOfferReview": "/api/candidate/offer-review",
+    "submitCandidateOfferReview": "/api/candidate/offer-review/submit",
+    "employeeDashboard": "/api/dashboard/employee",
+    "employeeProfile": "/api/employee/profile",
+    "personalInfo": "/api/employee/personal-info",
+    "employmentInfo": "/api/employee/employment-info",
+    "bankKyc": "/api/employee/bank-kyc",
+    "attendance": "/api/attendance",
+    "markAttendance": "/api/attendance/mark",
+    "leaveManagement": "/api/leave",
+    "applyLeave": "/api/leave/apply",
+    "leaveApprovals": "/api/leave/approvals",
+    "timeSheet": "/api/timesheet",
+    "submitTimesheet": "/api/timesheet/submit",
+    "payrollDashboard": "/api/payroll/dashboard",
+    "payrollPortal": "/api/payroll/employee-portal",
+    "paySlips": "/api/payroll/payslips",
+    "earningsArrears": "/api/payroll/earnings-arrears",
+    "loansAdvances": "/api/payroll/loans-advances",
+    "payrollAdminDashboard": "/api/admin/payroll/dashboard",
+    "payrollAdminOverview": "/api/admin/payroll/overview",
+    "payrollAdminProcessing": "/api/admin/payroll/processing",
+    "payrollAdminReports": "/api/admin/payroll/reports",
+    "payrollAdminReimbursements": "/api/admin/claims/reimbursements",
+    "payrollAdminApprovals": "/api/admin/claims/approvals",
+    "reimbursements": "/api/claims/reimbursements",
+    "approveClaim": "/api/claims/approve",
+    "pfEsi": "/api/compliance/pf-esi",
+    "itDeclaration": "/api/tax/it-declaration",
+    "submitItDeclaration": "/api/tax/it-declaration/submit"
+  }
+}
